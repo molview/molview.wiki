@@ -1,69 +1,102 @@
 Roadmap
 =======
+We have many future plans for MolView! Not only do we want to implement new
+features on top of the features we already have. We also want to create a whole
+new architecture so everyone with a little knowledge about programming and a lot
+of interest in chemistry can build add-ons and share them with others.
+Feel free to contact <info@molview.org> if you have ideas you think should be
+added to this page.
 
-Main interface
---------------
-- Material Design
-- Touch menu drawer
-- Preferences dialog
-- Autocomplete for SMILES, InChi, InChiKey and Molecular Formula
-- Dataset checklist for common Autocomplete autofill sources
-- Dynamic CIF cell size in crystal menu
+New architecture
+----------------
+The new MolView 3.0 architecture will contain as less as possible code in it's core.
+It will ultimately provide a powerfull API to build add-ons which integrate nicely
+with the MolView interface components. It will also incorporate a way to utility
+modules so we can continue adding more complicated functions without messing up
+the core. Most features we have right now will be transferred to add-ons and
+utility modules in order to Keep it Simple, Stupid (we love to [KISS](http://en.wikipedia.org/wiki/KISS_principle))
+The new architecture will ultimately enable you to create your own add-ons for MolView.
+More details about the architecture and which interface components it will contain
+are on its way.
 
-Sketcher
+Features
 --------
-- Class implementation
-- Ring detection
-- Soft hydrogens
-- Functional groups
-- Lewis dot structures display
-- Polymer units implementation
-- PoseView like protein display: http://poseview.zbh.uni-hamburg.de
-- URL API for /embed.sketcher (create new inheritance model)
-- SVG export (through canvas context wrapper)
+This section contains a list of features we want to add to MolView sometime soon.
+These features will be added to the GitHub issue tracker and bundled using
+milestones in order keep track of progress. All features in this list are
+formulated as [User Sories](http://scrummethodology.com/scrum-user-stories/)
+in order to describe their relevance.
 
-Model
+- **Common**
+  - As a new user, *I want to follow a tour trough MolView* so that I can learn it fast
+  - As an unexperienced user, *I want a ribbon toolbar* so that all tools can be found in one place easily
+  - As an advanced user, *I want to edit local storage settings in the web UI* so that I can manage all settings
+  - As a non-English user, *I want to use MolView in my primary language* so that I can understand it more quickly
+  - As a user, *I want to export loaded data into a JMV file* so that I can easily save and share it
+  - As a user, *I want to report issues in the web UI* so that they can be reviewed and solved
+  - As a transparency fan, *I want to use Piwik for the website analytics* so that the stats can be published online
+-  **Autocomplete**
+  - As a user, *I want the autocomplete to recognize SMILES, InChi, InChiKey and molecular formulas*
+  - As a frequent user, *I want to choose which databases are used for the autocomplete* so that I can personalize its behavior
+  - As a protein explorer, *I want that the autocomplete knows more proteins* so that I can find them easier
+- **Sketcher**
+  - **Ring detection**
+    - As a user, *I want that offset bonds are always rendered inside rings* so that rings look more clean
+    - As a user, *I want that benzene rings can optionally be rendered using the circle notation* in order to be more distinguished
+  - **Implicit hydrogen atoms**
+    - As a user, *I want that implicit hydrogens are automatically hidden* so that the molecule looks more clean
+    - As a user, *I want that implicit hydrogens are rendered using generated coordinates when skeletal display is disabled*
+  - **Functional groups**
+    - As a user, *I want to add entire functional groups* so that I can build molecules more easily
+    - As a user, *I want FGs to be automatically displayed as single label* so that I can recognize them more easily
+  - **Other subjects**
+    - As a user, *I want that multi-select tools are usable together with other tools* so that I don't have to switch all the time
+    - As a user, *I want that lone-pairs are drawn using dots* so that I can recognize them
+    - As a user, *I want to draw monomers* so that I can view the corresponding polymer in 3D
+    - As a user, *I want to draw hydrogen bonds using dashed lines* so that they can be included in the structural formula
+    - As a user, *I want to export vector images* so that I can scale them later
+    - As a teacher, *I want to embed the sketcher* so that I can challenge students to draw a certain molecule in it
+- **Model**
+  - As a presenter, *I want the 3D model to rotate automatically* so that I can showcase the model
+  - As a user, *I want to switch ligands, solvents, ions, chains, etc. in proteins on and off* so that I can explore the protein more easily
+  - As a user, *I want to view all possible biological assemblies of a protein* so that I can explore them all
+  - As a user, *I want to change the crytal supercell size dynamically* so that I can explore more supercells
+  - As a user, *I want to view crystal cells in the primary render engine* so that I can load them faster
+
+Ideas
 -----
-- Class implementation
-- Auto-rotate function
-- Toolbar with contextual tools
-- EDTSurf (protein surfaces) implementation in GLmol
-- THREE.js upgrade for GLmol
-- THREE.CanvasRenderer for GLmol
-- THREE.RaytracingRenderer for GLmol
-- HQ OBJ export on top of GLmol
-- CIF loader for GLmol
-- Protein solvents display
-- Dotted H-bonds and SS-bonds for proteins
-- Switch for multiple protein assemblies
-- Electron density maps (MO) for macromolecules and small molecules
-- Interactive macromolecule exploration mode
+Below is a list containing ideas for new MolView features which require more
+research and have less priority. They would make MolView much more awesome though.
 
-Datasets
---------
-- Crystal morphology from Smorf viewer (special collection)
-- Reaction animations using the MACiE database (special collection)
-- Reaction animations from ChemTube3D (special collection)
-- More extensive protein autocomplete dataset
-- PDBe binding in order to replace RCSB
-- ChemSpider PHP binding
-- OpenData spectra from ChemSpider
-- New SpectrumView class with support for more spectra and spectral analysis
-- COD image API
-- COD mirror
+- Protein-ligand complexes 2D depiction like in [PoseView](http://poseview.zbh.uni-hamburg.de)
+- Volumetric and mesh rendering of electron density maps
+- Protein isosurface calculation and rendering
+- HOMO/LUMO for small molecules
+- OBJ and PovRay export + server-side povray rendering
+- H-bonds and SS-bonds in 3D view for proteins
+- Extensive spectra analysis tools
+- Molecular dynamics platform
+- Server-side thumbnail rendering
 
-Misc
-----
-- Create MolView blog based on Jekyll
-- Move changelog to GitHub release notes
-- Use GitHub issue tracker for all revisions and bugs
-- MolView home website (pages: features, about, manual, changelog, license, feedback)
-- MolView manual as single wikitext collection
-- Images and animations for MolView web manual
-- JMV (JSON MolView data) files (local, gdrive, dropbox)
-- Client-side structural formula depiction using JavaScript
-- Server-side structural formula rendering using NodeJS
-- Server-side protein thumbnail rendering using NodeJS and PV (http://github.com/biasmv/pv)
-- Developer framework: layer extensions and search extensions
-- Create extensions from already existing features to remove them from the core program
-- Android app based on CrossWalk
+Interesting datasets and databases
+----------------------------------
+Below is a list containing datasets and databases which should probably be
+implented in MolView.
+
+- [PDBe](http://www.ebi.ac.uk/pdbe/): PDB mirror which might be more suitable than RCSB
+- [Smorf](http://www.smorf.nl/): crystal morphology data
+- [MACiE](http://www.ebi.ac.uk/thornton-srv/databases/MACiE/): detailled enzyme reactions
+- [ChemTube3D](http://www.chemtube3d.com/): collection of chemical simulations specifically for education
+- [ChemSpider](http://www.chemspider.com/): huge compound database with CIF and spectra data
+
+
+Interesting new libraries and technologies
+------------------------------------------
+Below is a list of interesting projects which should be implemented in MolView.
+
+- [Piwik](http://piwik.org/): Open-Source, self-hosted web analytics
+- [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
+- [PV](http://github.com/biasmv/pv): beautifull 3D protein viewer
+- [Native Client](https://developer.chrome.com/native-client): runs C/C++ in browsers
+- [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing
+  MolView as Android app.

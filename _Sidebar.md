@@ -1,3 +1,5 @@
 * [Home](Home)
-* [Third-parties](Third-parties)
+* [Third-party-code](Third party code)
+* [Features](Features)
+* [Testing](Testing)
 * [Roadmap](Roadmap)
