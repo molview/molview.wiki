@@ -50,6 +50,7 @@ in order to describe their relevance.
     - As a user, *I want to add entire functional groups* so that I can build molecules more easily
     - As a user, *I want FGs to be automatically displayed as single label* so that I can recognize them more easily
   - **Other subjects**
+    - As a mobile user, **I want to use pinch-zoom** so that I can zoom in and out more easily
     - As a user, *I want that multi-select tools are usable together with other tools* so that I don't have to switch all the time
     - As a user, *I want that lone-pairs are drawn using dots* so that I can recognize them
     - As a user, *I want to draw monomers* so that I can view the corresponding polymer in 3D
@@ -98,5 +99,5 @@ Below is a list of interesting projects which should be implemented in MolView.
 - [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
 - [PV](http://github.com/biasmv/pv): beautifull 3D protein viewer
 - [Native Client](https://developer.chrome.com/native-client): runs C/C++ in browsers
-- [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing
-  MolView as Android app.
+- [Presentation API](http://w3c.github.io/presentation-api/): present content on external displays
+- [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing MolView as Android app.
