@@ -69,6 +69,7 @@ Ideas
 Below is a list containing ideas for new MolView features which require more
 research and have less priority. They would make MolView much more awesome though.
 
+- [[Molecular dynamics|Molecular-dynamics]] platform
 - Protein-ligand complexes 2D depiction like in [PoseView](http://poseview.zbh.uni-hamburg.de)
 - Volumetric and mesh rendering of electron density maps
 - Protein isosurface calculation and rendering
@@ -76,7 +77,6 @@ research and have less priority. They would make MolView much more awesome thoug
 - OBJ and PovRay export + server-side povray rendering
 - H-bonds and SS-bonds in 3D view for proteins
 - Extensive spectra analysis tools
-- Molecular dynamics platform
 - Server-side thumbnail rendering
 
 Interesting datasets and databases
@@ -95,7 +95,7 @@ Interesting new libraries and technologies
 ------------------------------------------
 Below is a list of interesting projects which should be implemented in MolView.
 
-- [Piwik](http://piwik.org/): Open-Source, self-hosted web analytics
+- [[Emscripten|Emscripten-applications]]: LLVM-to-JavaScript compiler
 - [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
 - [PV](http://github.com/biasmv/pv): beautifull 3D protein viewer
 - [Native Client](https://developer.chrome.com/native-client): runs C/C++ in browsers

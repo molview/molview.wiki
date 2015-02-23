@@ -14,11 +14,11 @@ from these databases as interactive visualizations using modern web technologies
 The [Virtual Model Kit](http://chemagic.com/JSmolVMK2.htm) has been a source of
 inspiration for the birth of this project.
 
-Wiki Contents
-=============
+Table of Contents
+=================
 - **[[Home|Home]]**
-- **[[Third party code|Third party code]]**
-- **[[Testing|Testing]]**
+- **[[Third party code|Third-party-code]]**
 - **[[Roadmap|Roadmap]]**
-  - [[MolView 3 architecture|MolView 3 architecture]]
-  - [[Molecular dynamics|Molecular dynamics]]
+  - [[MolView 3 architecture|MolView-3-architecture]]
+  - [[Molecular dynamics|Molecular-dynamics]]
+  - [[Emscripten applications|Emscripten-applications]]
