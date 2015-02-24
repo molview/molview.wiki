@@ -2,18 +2,55 @@ MolView 3 architecture
 ======================
 Over the past year, more and more features have been added to MolView. This has
 caused the MolView core to get a little messed up. In order to keep the MolView
-core clean, we are going to rewrite it entirely. The new core will be focussed
-on providing an API for add-ons so that all actual tools can be developed
-independently from the core. This will also enable other programmers and
-tinkerers to develop their own add-on. This document contains the full
+core clean, I (Herman) am going to rewrite it entirely. The new core will be
+focussed on providing an API for add-ons so that all actual tools can be
+developed independently from the core. This will also enable other programmers
+and tinkerers to develop their own add-on. This document contains the full
 description of the new MolView 3 architecture proposal.
+
+Table of Contents
+=================
+- [SCM and git](#scm-and-git)
+    - [Version numbering](#version-numbering)
+    - [GitHub issue tracker](#github-issue-tracker)
+    - [Repositories](#repositories)
+    - [Branches](#branches)
+    - [Git workflow](#git-workflow)
 
 ## SCM and git
 A number of things with respect to SCM and git will change in MolView 3. These changes
-include the way tasks are managed, how MolView is divided into repositories and
+include the way the project is managed, how it is divided into repositories and
 how these repositories are structured.
 
+### Version numbering
+Until now, the MolView versioning system has not been well defined. Versions
+below MolView 2 have not been tracked using git at all. MolView 3 will introduce
+[semantic versioning](http://semver.org/). This means each version has three
+numbers (just like in MolView 2.x, but this time with strict rules)
+Version tags will contain the text `vMAJOR.MINOR.PATCH`:
+
+1. **MAJOR** version when there are incompatible API changes
+2. **MINOR** version when there are backward compatible API changes
+3. **PATCH** version when there are backward compatible bug fixes
+
+In this case the API refers to everything directly related to building add-ons
+and modules (more about add-ons and modules later)
+All MolView repositories should honor this numbering system so we can handle
+add-on and module dependencies smoothly.
+
 ### GitHub issue tracker
+Starting with MolView 3, I want to fully exploit the power of a project management tool.
+Fortunately, GitHub offers a very nice issue tracker. I strive to fully use this
+issue tracker and all its features. A recap of the most important features:
+- **Issue listing and discussion:** you can view a list of all issues for each
+   repository. If you are a GitHub member, you can help solving these issues by
+   commenting about your own test results or possible solutions.
+- **Milestones:** issues can be assigned to milestones. When a milestone is completed
+   the `dev` branch is pulled to the `beta` branch, tagged as minor beta version
+   and released as beta version (more about branches later)
+- **Commit keywords:** using commit message keywords issues can be closed
+   automatically. This way milestone progress and issue state is kept
+   up-to-date without extra work.
 
 ### Repositories
 The MolView 3 core is stored in the `molview/molview` repository. All
@@ -36,10 +73,37 @@ Generated documentation should always be generated from the `release` branch.
 Handwritten documentation should aways be stored in a GitHub wiki.
 
 ### Git workflow
-There are a couple of rules to define how the git branches should be utilized:
-1. Pushes to the `dev` branch are only accepted if all automated tests succeed.
-2. The `dev` branch should be merged into the `beta` branch when a milestone is reached
-3. The `beta` branch can be merged into the `release` branch after a sufficient ammount of time
-4. If a bug is detected in the `beta` branch, it should be reported in the GitHub
-   issue tracker and added to a milestone. Until the milestone is completed and merged
-   into the `beta` branch, the `beta` branch may not be merged into the`release` branch.
+There are a couple of rules to define how the git branches should be utilized.
+These rules are defined in this section.
+
+**When commits are pushed to the dev branch:**
+
+1. It's highly recommended but not requried to pass all automated tests before commiting
+2. The build script must exit succesfully before the push is accepted
+
+**When a milestone is finished:**
+
+1. The `dev` branch should be merged into the `beta` branch
+2. All automated tests must pass before the merge can be completed
+3. A new minor version should be released (reset patch level)
+
+**When a bug is detected in the beta branch:**
+
+1. Freeze `release` branch until this issue is resolved
+2. Report bug in GitHub issue tracker
+3. Review bug (add to milestone if there are multiple pending bugs)
+4. Solve issue (2 options)
+    - Small patches by admins
+        1. Fix bug in the `beta` branch
+        2. Merge `beta` branch back into the `dev` branch
+    - Large patches (requiring multiple commits)
+        1. Fix bug in separate branch called `issue-GITHUB_ISSUE_NUMBER`
+        2. Create pull-request to merge the issue branch into the `beta` branch
+        3. Repository admin reviews pull-requests
+        4. Pull-request is closed and issue branch is deleted
+5. Release patched version in `beta` branch
+
+**When the beta branch has proven to be stable:**
+
+1. The `beta` branch should be merged into the `release` branch
+2. The API docs should be regenerated and published online

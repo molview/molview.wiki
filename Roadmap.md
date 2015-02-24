@@ -27,42 +27,42 @@ milestones in order keep track of progress. All features in this list are
 formulated as [User Sories](http://scrummethodology.com/scrum-user-stories/)
 in order to describe their relevance.
 
-- **Common**
-  - As a new user, *I want to follow a tour trough MolView* so that I can learn it fast
-  - As an unexperienced user, *I want a ribbon toolbar* so that all tools can be found in one place easily
-  - As an advanced user, *I want to edit local storage settings in the web UI* so that I can manage all settings
-  - As a non-English user, *I want to use MolView in my primary language* so that I can understand it more quickly
-  - As a user, *I want to export loaded data into a JMV file* so that I can easily save and share it
-  - As a user, *I want to report issues in the web UI* so that they can be reviewed and solved
-  - As a transparency fan, *I want to use Piwik for the website analytics* so that the stats can be published online
--  **Autocomplete**
-  - As a user, *I want the autocomplete to recognize SMILES, InChi, InChiKey and molecular formulas*
-  - As a frequent user, *I want to choose which databases are used for the autocomplete* so that I can personalize its behavior
-  - As a protein explorer, *I want that the autocomplete knows more proteins* so that I can find them easier
-- **Sketcher**
-  - **Ring detection**
-    - As a user, *I want that offset bonds are always rendered inside rings* so that rings look more clean
-    - As a user, *I want that benzene rings can optionally be rendered using the circle notation* in order to be more distinguished
-  - **Implicit hydrogen atoms**
-    - As a user, *I want that implicit hydrogens are automatically hidden* so that the molecule looks more clean
-    - As a user, *I want that implicit hydrogens are rendered using generated coordinates when skeletal display is disabled*
-  - **Functional groups**
-    - As a user, *I want to add entire functional groups* so that I can build molecules more easily
-    - As a user, *I want FGs to be automatically displayed as single label* so that I can recognize them more easily
-  - **Other subjects**
-    - As a mobile user, **I want to use pinch-zoom** so that I can zoom in and out more easily
-    - As a user, *I want that multi-select tools are usable together with other tools* so that I don't have to switch all the time
-    - As a user, *I want that lone-pairs are drawn using dots* so that I can recognize them
-    - As a user, *I want to draw monomers* so that I can view the corresponding polymer in 3D
-    - As a user, *I want to draw hydrogen bonds using dashed lines* so that they can be included in the structural formula
-    - As a user, *I want to export vector images* so that I can scale them later
-    - As a teacher, *I want to embed the sketcher* so that I can challenge students to draw a certain molecule in it
-- **Model**
-  - As a presenter, *I want the 3D model to rotate automatically* so that I can showcase the model
-  - As a user, *I want to switch ligands, solvents, ions, chains, etc. in proteins on and off* so that I can explore the protein more easily
-  - As a user, *I want to view all possible biological assemblies of a protein* so that I can explore them all
-  - As a user, *I want to change the crytal supercell size dynamically* so that I can explore more supercells
-  - As a user, *I want to view crystal cells in the primary render engine* so that I can load them faster
++ **Common**
+    + As a new user, *I want to follow a tour trough MolView* so that I can learn it fast
+    + As an unexperienced user, *I want a ribbon toolbar* so that all tools can be found in one place easily
+    + As an advanced user, *I want to edit local storage settings in the web UI* so that I can manage all settings
+    + As a non-English user, *I want to use MolView in my primary language* so that I can understand it more quickly
+    + As a user, *I want to export loaded data into a JMV file* so that I can easily save and share it
+    + As a user, *I want to report issues in the web UI* so that they can be reviewed and solved
+    + As a transparency fan, *I want to use Piwik for the website analytics* so that the stats can be published online
++ **Autocomplete**
+    + As a user, *I want the autocomplete to recognize SMILES, InChi, InChiKey and molecular formulas*
+    + As a frequent user, *I want to choose which databases are used for the autocomplete* so that I can personalize its behavior
+    + As a protein explorer, *I want that the autocomplete knows more proteins* so that I can find them easier
++ **Sketcher**
+    + **Ring detection**
+        + As a user, *I want that offset bonds are always rendered inside rings* so that rings look more clean
+        + As a user, *I want that benzene rings can optionally be rendered using the circle notation* in order to be more distinguished
+    + **Implicit hydrogen atoms**
+        + As a user, *I want that implicit hydrogens are automatically hidden* so that the molecule looks more clean
+        + As a user, *I want that implicit hydrogens are rendered using generated coordinates when skeletal display is disabled*
+    + **Functional groups**
+        + As a user, *I want to add entire functional groups* so that I can build molecules more easily
+        + As a user, *I want FGs to be automatically displayed as single label* so that I can recognize them more easily
+    + **Other subjects**
+        + As a mobile user, **I want to use pinch-zoom** so that I can zoom in and out more easily
+        + As a user, *I want that multi-select tools are usable together with other tools* so that I don't have to switch all the time
+        + As a user, *I want that lone-pairs are drawn using dots* so that I can recognize them
+        + As a user, *I want to draw monomers* so that I can view the corresponding polymer in 3D
+        + As a user, *I want to draw hydrogen bonds using dashed lines* so that they can be included in the structural formula
+        + As a user, *I want to export vector images* so that I can scale them later
+        + As a teacher, *I want to embed the sketcher* so that I can challenge students to draw a certain molecule in it
++ **Model**
+    + As a presenter, *I want the 3D model to rotate automatically* so that I can showcase the model
+    + As a user, *I want to switch ligands, solvents, ions, chains, etc. in proteins on and off* so that I can explore the protein more easily
+    + As a user, *I want to view all possible biological assemblies of a protein* so that I can explore them all
+    + As a user, *I want to change the crytal supercell size dynamically* so that I can explore more supercells
+    + As a user, *I want to view crystal cells in the primary render engine* so that I can load them faster
 
 Ideas
 -----
