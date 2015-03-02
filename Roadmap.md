@@ -39,6 +39,7 @@ in order to describe their relevance.
     + As a user, *I want the autocomplete to recognize SMILES, InChi, InChiKey and molecular formulas*
     + As a frequent user, *I want to choose which databases are used for the autocomplete* so that I can personalize its behavior
     + As a protein explorer, *I want that the autocomplete knows more proteins* so that I can find them easier
+    + As a non-English user, *I want to search in my own language* so that I can find molecules more easily
 + **Sketcher**
     + **Ring detection**
         + As a user, *I want that offset bonds are always rendered inside rings* so that rings look more clean
@@ -50,7 +51,7 @@ in order to describe their relevance.
         + As a user, *I want to add entire functional groups* so that I can build molecules more easily
         + As a user, *I want FGs to be automatically displayed as single label* so that I can recognize them more easily
     + **Other subjects**
-        + As a mobile user, **I want to use pinch-zoom** so that I can zoom in and out more easily
+        + As a mobile user, *I want to use pinch-zoom* so that I can zoom in and out more easily
         + As a user, *I want that multi-select tools are usable together with other tools* so that I don't have to switch all the time
         + As a user, *I want that lone-pairs are drawn using dots* so that I can recognize them
         + As a user, *I want to draw monomers* so that I can view the corresponding polymer in 3D
@@ -70,6 +71,7 @@ Below is a list containing ideas for new MolView features which require more
 research and have less priority. They would make MolView much more awesome though.
 
 - [[Molecular dynamics|Molecular-dynamics]] platform
+- Collaborative dictionary of translated names for PubChem records
 - Protein-ligand complexes 2D depiction like in [PoseView](http://poseview.zbh.uni-hamburg.de)
 - Volumetric and mesh rendering of electron density maps
 - Protein isosurface calculation and rendering
@@ -96,8 +98,10 @@ Interesting new libraries and technologies
 Below is a list of interesting projects which should be implemented in MolView.
 
 - [[Emscripten|Emscripten-applications]]: LLVM-to-JavaScript compiler
+- [Lodash](https://lodash.com/): powerful utilities for better code
 - [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
 - [PV](http://github.com/biasmv/pv): beautifull 3D protein viewer
 - [Native Client](https://developer.chrome.com/native-client): runs C/C++ in browsers
 - [Presentation API](http://w3c.github.io/presentation-api/): present content on external displays
+- [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API): client-side SQL database
 - [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing MolView as Android app.
