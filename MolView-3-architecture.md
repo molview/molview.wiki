@@ -10,12 +10,15 @@ description of the new MolView 3 architecture proposal.
 
 Table of Contents
 =================
-- [SCM and git](#scm-and-git)
+1. [SCM and git](#scm-and-git)
     - [Version numbering](#version-numbering)
     - [GitHub issue tracker](#github-issue-tracker)
     - [Repositories](#repositories)
     - [Branches](#branches)
     - [Git workflow](#git-workflow)
+2. [Design](#design)
+3. [Add-ons](#add-ons)
+4. [MolView server](#molview-server)
 
 ## SCM and git
 A number of things with respect to SCM and git will change in MolView 3. These changes
@@ -39,9 +42,8 @@ All MolView repositories should honor this numbering system so we can handle
 add-on and module dependencies smoothly.
 
 ### GitHub issue tracker
-Starting with MolView 3, I want to fully exploit the power of a project management tool.
-Fortunately, GitHub offers a very nice issue tracker. I strive to fully use this
-issue tracker and all its features. A recap of the most important features:
+Starting with MolView 3, I want to fully exploit the power of the GitHub issue tracker.
+A recap of it's most important features:
 - **Issue listing and discussion:** you can view a list of all issues for each
    repository. If you are a GitHub member, you can help solving these issues by
    commenting about your own test results or possible solutions.
@@ -57,10 +59,11 @@ The MolView 3 core is stored in the `molview/molview` repository. All
 handwritten documentation is stored in `molview/molview.wiki` and all
 generated documentation will be published using GitHub pages on `docs.molview.org`
 The official MolView blog is stored in `molview/molview-blog`. News updates,
-tutorials and articles will be posted to this Jekyll blog. All modules and
+tutorials and articles will be posted to this Jekyll blog. All libraries and
 add-ons should be stored in separate repositories using these naming conventions:
-- `mvm-*` MolView Module
-- `mva-*` MolView Add-on
+- `mva-*` MolView Add-on (unique set of features integrated in te UI)
+- `mvl-*` MolView Library (set of functions imported by multiple add-ons)
+- `mvd-*` MolView Data (dataset stored on the MolView static data server)
 
 ### Branches
 All official repositories should contain these three branches:
@@ -107,3 +110,21 @@ These rules are defined in this section.
 
 1. The `beta` branch should be merged into the `release` branch
 2. The API docs should be regenerated and published online
+
+## Design
+
+## Add-ons
+### ES6 and Traceur
+### API wrappers
+### Nested Add-ons
+### Dependencies
+### Distribution
+
+## MolView server
+- static.molview.org
+- beta.molview.org
+- docs.molview.org
+- blog.molview.org
+- api.molview.org
+- app.molview.org
+- www.molview.org < molview.org

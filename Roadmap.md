@@ -98,10 +98,11 @@ Interesting new libraries and technologies
 Below is a list of interesting projects which should be implemented in MolView.
 
 - [[Emscripten|Emscripten-applications]]: LLVM-to-JavaScript compiler
+- [Native Client](https://developer.chrome.com/native-client): runs C/C++ in browsers
+- [JavaScript++](http://www.jspplang.org/): C++ like language which can be transcompiled into JavaScript
 - [Lodash](https://lodash.com/): powerful utilities for better code
 - [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
 - [PV](http://github.com/biasmv/pv): beautifull 3D protein viewer
-- [Native Client](https://developer.chrome.com/native-client): runs C/C++ in browsers
 - [Presentation API](http://w3c.github.io/presentation-api/): present content on external displays
 - [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API): client-side SQL database
 - [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing MolView as Android app.
