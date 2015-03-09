@@ -59,8 +59,10 @@ The MolView 3 core is stored in the `molview/molview` repository. All
 handwritten documentation is stored in `molview/molview.wiki` and all
 generated documentation will be published using GitHub pages on `docs.molview.org`
 The official MolView blog is stored in `molview/molview-blog`. News updates,
-tutorials and articles will be posted to this Jekyll blog. All libraries and
-add-ons should be stored in separate repositories using these naming conventions:
+tutorials and articles will be posted to this Jekyll blog. All add-ons, libraries
+and datasets should be stored in separate repositories. All these repositories
+should follow the naming conventions defined below except when the repository
+contains code which could be used outside of MolView (like MolPad)
 - `mva-*` MolView Add-on (unique set of features integrated in te UI)
 - `mvl-*` MolView Library (set of functions imported by multiple add-ons)
 - `mvd-*` MolView Data (dataset stored on the MolView static data server)
@@ -121,10 +123,11 @@ These rules are defined in this section.
 ### Distribution
 
 ## MolView server
-- static.molview.org
-- beta.molview.org
-- docs.molview.org
-- blog.molview.org
-- api.molview.org
-- app.molview.org
-- www.molview.org < molview.org
+- `static.molview.org` object storage for static resources
+- `beta.molview.org` domain for the deployment of the `beta` branch
+- `docs.molview.org` domain for all auto-generated documentation
+- `blog.molview.org` domain for the official MolView blog
+- `api.molview.org` domain for all server-side APIs
+- `app.molview.org` domain for the deployment of the `release` branch
+- `www.molview.org` domain for the MolView frontpage
+- `molview.org` (root domain) redirected to `www.molview.org`
