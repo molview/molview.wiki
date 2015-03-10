@@ -91,6 +91,7 @@ implented in MolView.
 - [MACiE](http://www.ebi.ac.uk/thornton-srv/databases/MACiE/): detailled enzyme reactions
 - [ChemTube3D](http://www.chemtube3d.com/): collection of chemical simulations specifically for education
 - [ChemSpider](http://www.chemspider.com/): huge compound database with CIF and spectra data
+- [Wikipathways](http://www.wikipathways.org/): open collection of biological pathways
 
 
 Interesting new libraries and technologies
@@ -103,6 +104,7 @@ Below is a list of interesting projects which should be implemented in MolView.
 - [Lodash](https://lodash.com/): powerful utilities for better code
 - [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
 - [PV](http://github.com/biasmv/pv): beautifull 3D protein viewer
+- [SpecTackle](https://bitbucket.org/sbeisken/specktackle/wiki/Home): charts for spectroscopy in life sciences
 - [Presentation API](http://w3c.github.io/presentation-api/): present content on external displays
 - [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API): client-side SQL database
-- [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing MolView as Android app.
+- [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing MolView as Android app
