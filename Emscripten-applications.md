@@ -1,13 +1,11 @@
 Emscripten applications
 =======================
 
-> [Emscripten](https://github.com/kripken/emscripten) is an [LLVM](https://en.wikipedia.org/wiki/LLVM)-to-JavaScript compiler.
-> It takes LLVM bitcode - which can be generated from C/C++, using `llvm-gcc` (DragonEgg) or `clang`,
-> or any other language that can be converted into LLVM - and compiles that into JavaScript,
-> which can be run on the web (or anywhere else JavaScript can run)
+[Emscripten](http://emscripten.org) is an LLVM-based project that compiles
+C and C++ into highly-optimizable JavaScript in [asm.js](http://asmjs.org/) format.
+This lets you run C and C++ on the web at near-native speed, without plugins.
 
-Emscripten can convert native programs into [optimized JavaScript](http://asmjs.org/).
-This opens up new possibilities for MolView like real-time 3D structure generation
+Emscripten opens up new possibilities for MolView like real-time 3D structure generation
 or client-side structural formula depiction. This page contains a collection of
 libraries and ideas which could be implemented in MolView using Emscripten.
 
@@ -32,7 +30,12 @@ libraries. Below is a list of Open-Source cheminformatics toolkits which support
 
 Fortran programs
 ----------------
-A lot of scientific libraries are written in Fortran. In order to compile them
-to JavaScript using Emscripten we will have to find a way to compile the Fortran
-code into LLVM bitcode. This can be done using [DragonEgg](http://dragonegg.llvm.org/).
-This method has not yet been tested though.
+A lot of scientific libraries are [written in Fortran](http://arstechnica.com/science/2014/05/scientific-computings-future-can-any-coding-language-top-a-1950s-behemoth/).
+In order to compile them to JavaScript using Emscripten we will have to find
+a way to compile the Fortran code into LLVM bitcode. This can be done using
+[DragonEgg](http://dragonegg.llvm.org/).
+
+**Related resources**
+- Emscripten issue [#998](https://github.com/kripken/emscripten/issues/998) *Fortran support*
+- Google Groups [discussion](https://groups.google.com/forum/#!topic/emscripten-discuss/isZ-Z_58ypE) *Fortran compilation*
+- Unofficial compiler helper script: [emfortran](https://github.com/zmaril/emscripten/blob/91f9e20887badcf48abda7eeec7c69e275e50195/emfortran)

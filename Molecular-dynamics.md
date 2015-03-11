@@ -9,20 +9,22 @@ Software
 This list contains libraries and (online) programs which might help implementing
 MD simulations in MolView.
 
-- [MOPAC](http://openmopac.net/) (**Fortran**)
+- **[MOPAC](http://openmopac.net/) (Fortran)**
     Semi-empirical quantum chemistry program which might be suitable to compile
     MACiE enzyme reactions ([Mol4D](http://www.cmbi.ru.nl/mol4d) uses MOPAC to
-    compute simple organic reactions)
-- [NWChem](http://www.nwchem-sw.org/) (**Fortran**)
+    compute simple organic reactions on the fly)
+- **[NWChem](http://www.nwchem-sw.org/) (Fortran)**
     Computational chemistry tools aimed at parallel computing and high performance
-- [NAMD](http://www.ks.uiuc.edu/Research/namd/) (**C**)
+- **[NAMD](http://www.ks.uiuc.edu/Research/namd/) (C)**
     Computational chemistry tools aimed at parallel computing and high performance,
     NAMD is apparently able to run [interactive MD simulations](http://www.ks.uiuc.edu/Research/vmd/imd/)
-- [GROMACS](http://www.gromacs.org/) (**C**, [GitHub repository](https://github.com/gromacs/gromacs))
+- **[GROMACS](http://www.gromacs.org/) (C)**
     Computational chemistry tools aimed at parallel computing and high performance,
     very active project compared to NWChem and NAMD
-- [CP2K](http://www.cp2k.org/) (**Fortran**, [GitHub repository](https://github.com/cp2k/cp2k))
+    ([GitHub repository](https://github.com/gromacs/gromacs))
+- **[CP2K](http://www.cp2k.org/) (Fortran)**
     Toolkit for atomistic and molecular simulations
+    ([GitHub repository](https://github.com/cp2k/cp2k))
 
 Databases
 ---------
