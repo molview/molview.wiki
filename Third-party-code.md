@@ -19,7 +19,7 @@ used to build MolView including [Grunt](http://gruntjs.com/) and [Bower](http://
 | [MobileDetect]    | PHP        | MIT          |
 | [Parsedown]       | PHP        | MIT          |
 
-[Ketcher]: http://ggasoftware.com/opensource/ketcher
+[Ketcher]: https://github.com/ggasoftware/ketcher
 [ChemDoodleWeb]: http://web.chemdoodle.com/
 [JSmol]: http://jmol.sourceforge.net/
 [GLmol]: https://github.com/biochem-fan/GLmol

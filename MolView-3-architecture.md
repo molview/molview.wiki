@@ -10,15 +10,24 @@ description of the new MolView 3 architecture proposal.
 
 Table of Contents
 =================
-1. [SCM and git](#scm-and-git)
+1. [Ideology](#ideology)
+2. [SCM and git](#scm-and-git)
     - [Version numbering](#version-numbering)
     - [GitHub issue tracker](#github-issue-tracker)
     - [Repositories](#repositories)
     - [Branches](#branches)
     - [Git workflow](#git-workflow)
-2. [Design](#design)
-3. [Add-ons](#add-ons)
-4. [MolView server](#molview-server)
+3. [Design](#design)
+    - [Mock-ups](#mock-ups)
+    - [Control panel](#control-panel)
+    - [Search panel](#search-panel)
+    - [View container](#view-container)
+    - [Dialogs](#dialogs)
+    - [Toasts](#toasts)
+4. [Add-ons](#add-ons)
+5. [Backend](#backend)
+
+## Ideology
 
 ## SCM and git
 A number of things with respect to SCM and git will change in MolView 3. These changes
@@ -114,6 +123,41 @@ These rules are defined in this section.
 2. The API docs should be regenerated and published online
 
 ## Design
+This section contains information about the MolView 3 design and all of its
+elements.
+
+### Mock-ups
+#### Large displays
+#### Small displays
+
+### Control panel
+
+#### Main-menu
+The main-menu is intended for all actions which concerns something else than
+just what you are doing inside MolView. Therefore the main-menu will contain
+all file actions like saving and loading data in the Cloud (like Google Drive
+and Dropbox) or on your local machine. It will likely contain the tools for
+embedding views (which is a core element)
+
+#### Quick access toolbar
+#### Ribbon
+##### Sub tabs
+##### Context tabs
+##### Start tab
+#### Tab page
+##### Tab page groups
+##### Tab page widgets
+
+### Search panel
+
+### View container
+#### View components
+#### View compositions
+#### View event handling
+
+### Dialogs
+
+### Toasts
 
 ## Add-ons
 ### ES6 and Traceur
@@ -122,7 +166,12 @@ These rules are defined in this section.
 ### Dependencies
 ### Distribution
 
-## MolView server
+## Backend
+### Embedding views
+### Serving metadata
+
+### Official
+
 - `static.molview.org` object storage for static resources
 - `beta.molview.org` domain for the deployment of the `beta` branch
 - `docs.molview.org` domain for all auto-generated documentation

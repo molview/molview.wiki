@@ -34,6 +34,8 @@ datasets exist on the world wide web.
 
 - **Molecular Dynamics Extended Library** ([MoDEL](http://mmb.pcb.ub.es/MoDEL/))
     Contains MD trajectories of monomeric soluble macromolecules
+- **Database of Macromolecular Movements** ([MolMovDB](http://molmovdb.org/))
+    Contains trajectories of motions that occur in proteins and other macromolecules.
 - **Membrane Proteins Database** ([MemProtDB](http://sbcb.bioch.ox.ac.uk/memprotmd/))
     Contains MD trajectories displaying interactions between membrane proteins
     and lipids to study the self-assembly (folding) and stability of membrane proteins
