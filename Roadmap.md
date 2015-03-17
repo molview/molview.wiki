@@ -10,7 +10,7 @@ added to this page.
 New architecture
 ----------------
 The new MolView 3.0 architecture will contain as less as possible code in it's core.
-It will ultimately provide a powerfull API to build add-ons which integrate nicely
+It will ultimately provide a powerful API to build add-ons which integrate nicely
 with the MolView interface components. It will also incorporate a way to utility
 modules so we can continue adding more complicated functions without messing up
 the core. Most features we have right now will be transferred to add-ons and
@@ -24,7 +24,7 @@ Features
 This section contains a list of features we want to add to MolView sometime soon.
 These features will be added to the GitHub issue tracker and bundled using
 milestones in order keep track of progress. All features in this list are
-formulated as [User Sories](http://scrummethodology.com/scrum-user-stories/)
+formulated as [User Stories](http://scrummethodology.com/scrum-user-stories/)
 in order to describe their relevance.
 
 + **Common**
@@ -56,6 +56,7 @@ in order to describe their relevance.
         + As a user, *I want that lone-pairs are drawn using dots* so that I can recognize them
         + As a user, *I want to draw monomers* so that I can view the corresponding polymer in 3D
         + As a user, *I want to draw hydrogen bonds using dashed lines* so that they can be included in the structural formula
+        + As a user, *I want to copy an image from a 2D or 3D canvas using the right mouse button* so that I can paste it somewhere
         + As a user, *I want to export vector images* so that I can scale them later
         + As a teacher, *I want to embed the sketcher* so that I can challenge students to draw a certain molecule in it
 + **Model**
@@ -76,7 +77,7 @@ research and have less priority. They would make MolView much more awesome thoug
 - Volumetric and mesh rendering of electron density maps
 - Protein isosurface calculation and rendering
 - HOMO/LUMO for small molecules
-- OBJ and PovRay export + server-side povray rendering
+- OBJ and PovRay export + server-side PovRay rendering
 - H-bonds and SS-bonds in 3D view for proteins
 - Extensive spectra analysis tools
 - Server-side thumbnail rendering
@@ -103,8 +104,9 @@ Below is a list of interesting projects which should be implemented in MolView.
 - [JavaScript++](http://www.jspplang.org/): C++ like language which can be transcompiled into JavaScript
 - [Lodash](https://lodash.com/): powerful utilities for better code
 - [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
-- [PV](http://github.com/biasmv/pv): beautifull 3D protein viewer
+- [PV](http://github.com/biasmv/pv): beautiful 3D protein viewer
 - [SpecTackle](https://bitbucket.org/sbeisken/specktackle/wiki/Home): charts for spectroscopy in life sciences
 - [Presentation API](http://w3c.github.io/presentation-api/): present content on external displays
+- [Web Manifest](https://w3c.github.io/manifest/): JSON manifest for web applications
 - [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API): client-side SQL database
 - [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing MolView as Android app

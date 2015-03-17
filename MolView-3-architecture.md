@@ -11,23 +11,68 @@ description of the new MolView 3 architecture proposal.
 Table of Contents
 =================
 1. [Ideology](#ideology)
-2. [SCM and git](#scm-and-git)
-    - [Version numbering](#version-numbering)
-    - [GitHub issue tracker](#github-issue-tracker)
-    - [Repositories](#repositories)
-    - [Branches](#branches)
-    - [Git workflow](#git-workflow)
-3. [Design](#design)
+2. [Design](#design)
     - [Mock-ups](#mock-ups)
     - [Control panel](#control-panel)
     - [Search panel](#search-panel)
     - [View container](#view-container)
     - [Dialogs](#dialogs)
     - [Toasts](#toasts)
-4. [Add-ons](#add-ons)
-5. [Backend](#backend)
+    - [Guided tour](#guided-tour)
+3. [SCM and git](#scm-and-git)
+    - [Version numbering](#version-numbering)
+    - [GitHub issue tracker](#github-issue-tracker)
+    - [Repositories](#repositories)
+    - [Branches](#branches)
+    - [Git workflow](#git-workflow)
+4. [Technologies](#technologies)
+5. [Add-ons](#add-ons)
+6. [Backend](#backend)
 
 ## Ideology
+
+### Purpose
+
+### User interface
+
+## Design
+This section contains information about the MolView 3 design and all of its
+elements.
+
+### Mock-ups
+#### Large displays
+#### Small displays
+
+### Control panel
+
+#### Main-menu
+The main-menu is intended for all actions which concerns something else than
+just what you are doing inside MolView. Therefore the main-menu will contain
+all file actions like saving and loading data in the Cloud (like Google Drive
+and Dropbox) or on your local machine. It will likely contain the tools for
+embedding views (which is a core element)
+
+#### Quick access toolbar
+#### Ribbon
+##### Sub tabs
+##### Context tabs
+##### Start tab
+#### Tab page
+##### Tab page groups
+##### Tab page widgets
+
+### Search panel
+
+### View container
+#### View components
+#### View compositions
+#### View event handling
+
+### Dialogs
+
+### Toasts
+
+### Guided tour
 
 ## SCM and git
 A number of things with respect to SCM and git will change in MolView 3. These changes
@@ -71,8 +116,8 @@ The official MolView blog is stored in `molview/molview-blog`. News updates,
 tutorials and articles will be posted to this Jekyll blog. All add-ons, libraries
 and datasets should be stored in separate repositories. All these repositories
 should follow the naming conventions defined below except when the repository
-contains code which could be used outside of MolView (like MolPad)
-- `mva-*` MolView Add-on (unique set of features integrated in te UI)
+has a special name for itself (like MolPad and Splot)
+- `mva-*` MolView Add-on (unique set of features integrated in the UI)
 - `mvl-*` MolView Library (set of functions imported by multiple add-ons)
 - `mvd-*` MolView Data (dataset stored on the MolView static data server)
 
@@ -92,8 +137,8 @@ These rules are defined in this section.
 
 **When commits are pushed to the dev branch:**
 
-1. It's highly recommended but not requried to pass all automated tests before commiting
-2. The build script must exit succesfully before the push is accepted
+1. It's highly recommended but not required to pass all automated tests before committing
+2. The build script must exit successfully before the push is accepted
 
 **When a milestone is finished:**
 
@@ -122,45 +167,14 @@ These rules are defined in this section.
 1. The `beta` branch should be merged into the `release` branch
 2. The API docs should be regenerated and published online
 
-## Design
-This section contains information about the MolView 3 design and all of its
-elements.
-
-### Mock-ups
-#### Large displays
-#### Small displays
-
-### Control panel
-
-#### Main-menu
-The main-menu is intended for all actions which concerns something else than
-just what you are doing inside MolView. Therefore the main-menu will contain
-all file actions like saving and loading data in the Cloud (like Google Drive
-and Dropbox) or on your local machine. It will likely contain the tools for
-embedding views (which is a core element)
-
-#### Quick access toolbar
-#### Ribbon
-##### Sub tabs
-##### Context tabs
-##### Start tab
-#### Tab page
-##### Tab page groups
-##### Tab page widgets
-
-### Search panel
-
-### View container
-#### View components
-#### View compositions
-#### View event handling
-
-### Dialogs
-
-### Toasts
+## Technologies
+### Shadow DOM
+### CSS normalization
+### Event normalization
+### ES6 and Traceur
+### Web manifest
 
 ## Add-ons
-### ES6 and Traceur
 ### API wrappers
 ### Nested Add-ons
 ### Dependencies
