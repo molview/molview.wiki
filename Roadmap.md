@@ -63,6 +63,7 @@ in order to describe their relevance.
     + As a presenter, *I want the 3D model to rotate automatically* so that I can showcase the model
     + As a user, *I want to switch ligands, solvents, ions, chains, etc. in proteins on and off* so that I can explore the protein more easily
     + As a user, *I want to view all possible biological assemblies of a protein* so that I can explore them all
+    + As a user, *I want to load PDB split entries* so that I can also view very large structures
     + As a user, *I want to change the crytal supercell size dynamically* so that I can explore more supercells
     + As a user, *I want to view crystal cells in the primary render engine* so that I can load them faster
 

@@ -186,11 +186,11 @@ These rules are defined in this section.
 
 ### Official
 
-- `static.molview.org` object storage for static resources
-- `beta.molview.org` domain for the deployment of the `beta` branch
-- `docs.molview.org` domain for all auto-generated documentation
+- `static.molview.org` object storage for all static resources
+- `beta.molview.org` domain for the deployment of the beta core
+- `docs.molview.org` domain for all (auto-generated) documentation
 - `blog.molview.org` domain for the official MolView blog
 - `api.molview.org` domain for all server-side APIs
-- `app.molview.org` domain for the deployment of the `release` branch
+- `app.molview.org` domain for the deployment of the release core
 - `www.molview.org` domain for the MolView frontpage
 - `molview.org` (root domain) redirected to `www.molview.org`
