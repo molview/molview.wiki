@@ -1,16 +1,14 @@
 MolView 3 architecture
 ======================
-Over the past year, more and more features have been added to MolView. This has
-caused the MolView core to get a little messed up. In order to keep the MolView
-core clean, I (Herman) am going to rewrite it entirely. The new core will be
-focussed on providing an API for add-ons so that all actual tools can be
-developed independently from the core. This will also enable other programmers
-and tinkerers to develop their own add-on. This document contains the full
-description of the new MolView 3 architecture proposal.
+This document contains details concerning the MolView 3 architecture. MolView 3
+is the next major version of MolView which includes many improvements regarding
+internal architecture and future scalability.
 
 Table of Contents
 =================
 1. [Ideology](#ideology)
+    - [Purpose](#purpose)
+    - [User interface](#user-interface)
 2. [Design](#design)
     - [Mock-ups](#mock-ups)
     - [Control panel](#control-panel)
@@ -28,10 +26,35 @@ Table of Contents
 4. [Technologies](#technologies)
 5. [Add-ons](#add-ons)
 6. [Backend](#backend)
+7. [Legal policy](#legal-policy)
 
 ## Ideology
+Over the past year a lot of features have been added to MolView. This has caused
+the core to get messed up over time. The MolView 3 core will be rewritten entirely
+focused on providing an clean API for add-ons so that all actual tools can be
+developed independently from the core. This will hopefully keep the core clean.
+It will also enable other programmers and tinkerers to develop their own add-ons.
 
 ### Purpose
+I think that in order to rethink the architecture we first have to redefine the
+purpose of MolView. Moreover because this has never really been defined at all.
+
+I'd like to think of MolView as a program for non-experts to view data from
+experts. MolView is intended for, as its name suggests, viewing, and not reading.
+But it's not just viewing you can do in MolView, also modeling. In MolView 2.x
+you can draw structural formula's and convert them to 3D models. Future versions
+of MolView might also contain tools to model and display [reaction dynamics].
+This leads to these three main fields of interest in MolView:
+
+1. [Molecular graphics]: enable the user to find and view complex data in an intuitive way
+2. [Molecular modeling]: enable the user to perform complex molecular modeling easily
+3. [Computational chemistry]: enable the user to use computational chemistry without having to face its complexity
+    (mainly trough molecular graphics and molecular modeling)
+
+[reaction dynamics]: http://goldbook.iupac.org/R05170.html
+[molecular graphics]: http://goldbook.iupac.org/MT06970.html
+[molecular modeling]: http://goldbook.iupac.org/MT06971.html
+[computational chemistry]: http://goldbook.iupac.org/CT06952.html
 
 ### User interface
 
@@ -184,13 +207,16 @@ These rules are defined in this section.
 ### Embedding views
 ### Serving metadata
 
-### Official
+### Official domains
 
 - `static.molview.org` object storage for all static resources
+- `cod.molview.org` domain for custom COD mirror
+- `api.molview.org` domain for all server-side APIs (contains beta and release APIs)
+- `app.molview.org` domain for the deployment of the release core
 - `beta.molview.org` domain for the deployment of the beta core
 - `docs.molview.org` domain for all (auto-generated) documentation
 - `blog.molview.org` domain for the official MolView blog
-- `api.molview.org` domain for all server-side APIs
-- `app.molview.org` domain for the deployment of the release core
 - `www.molview.org` domain for the MolView frontpage
 - `molview.org` (root domain) redirected to `www.molview.org`
+
+## Legal policy

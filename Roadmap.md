@@ -72,7 +72,7 @@ Ideas
 Below is a list containing ideas for new MolView features which require more
 research and have less priority. They would make MolView much more awesome though.
 
-- [[Molecular dynamics|Molecular-dynamics]] platform
+- [[Reaction dynamics|Reaction-dynamics]] platform
 - Collaborative dictionary of translated names for PubChem records
 - Protein-ligand complexes 2D depiction like in [PoseView](http://poseview.zbh.uni-hamburg.de)
 - Volumetric and mesh rendering of electron density maps
@@ -91,7 +91,7 @@ implented in MolView.
 - [PDBe](http://www.ebi.ac.uk/pdbe/): PDB mirror which might be more suitable than RCSB
 - [Smorf](http://www.smorf.nl/): crystal morphology data
 - [MACiE](http://www.ebi.ac.uk/thornton-srv/databases/MACiE/): detailled enzyme reactions
-- [ChemTube3D](http://www.chemtube3d.com/): collection of chemical simulations specifically for education
+- [ChemTube3D](http://www.chemtube3d.com/): collection of chemical simulations for educational purposes
 - [ChemSpider](http://www.chemspider.com/): huge compound database with CIF and spectra data
 - [Wikipathways](http://www.wikipathways.org/): open collection of biological pathways
 - [ConSurfDB](consurfdb.tau.ac.il): evolutionary conservation profiles of PDB entries
