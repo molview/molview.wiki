@@ -9,15 +9,10 @@ added to this page.
 
 New architecture
 ----------------
-The new MolView 3.0 architecture will contain as less as possible code in it's core.
-It will ultimately provide a powerful API to build add-ons which integrate nicely
-with the MolView interface components. It will also incorporate a way to utility
-modules so we can continue adding more complicated functions without messing up
-the core. Most features we have right now will be transferred to add-ons and
-utility modules in order to Keep it Simple, Stupid (we love to [KISS](http://en.wikipedia.org/wiki/KISS_principle))
-The new architecture will ultimately enable you to create your own add-ons for MolView.
-More details about the architecture and which interface components it will contain
-are on its way.
+The next major version of MolView, MolView 3, will will be entirely rewritten in
+order to make MolView more sustainable and suitable for new features.
+I'm currently working out the MolView 3 architecture in the
+[[MolView 3 architecture|MolView-3-architecture]] document.
 
 Features
 --------
@@ -94,7 +89,7 @@ implented in MolView.
 - [ChemTube3D](http://www.chemtube3d.com/): collection of chemical simulations for educational purposes
 - [ChemSpider](http://www.chemspider.com/): huge compound database with CIF and spectra data
 - [Wikipathways](http://www.wikipathways.org/): open collection of biological pathways
-- [ConSurfDB](consurfdb.tau.ac.il): evolutionary conservation profiles of PDB entries
+- [ConSurfDB](v): evolutionary conservation profiles of PDB entries
 
 Interesting new libraries and technologies
 ------------------------------------------

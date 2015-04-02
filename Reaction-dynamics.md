@@ -17,7 +17,7 @@ dynamics simulations for MolView.
     Computational chemistry tools aimed at parallel computing and high performance
 - **[NAMD](http://www.ks.uiuc.edu/Research/namd/) (C)**
     Computational chemistry tools aimed at parallel computing and high performance,
-    NAMD is apparently able to run [interactive MD simulations](http://www.ks.uiuc.edu/Research/vmd/imd/)
+    NAMD is apparently able to run an [Interactive Molecular Dynamics Simulation](http://www.ks.uiuc.edu/Research/vmd/imd/)
 - **[GROMACS](http://www.gromacs.org/) (C)**
     Computational chemistry tools aimed at parallel computing and high performance,
     very active project compared to NWChem and NAMD

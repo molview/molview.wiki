@@ -9,62 +9,101 @@ Table of Contents
 1. [Ideology](#ideology)
     - [Purpose](#purpose)
     - [User interface](#user-interface)
-2. [Design](#design)
-    - [Mock-ups](#mock-ups)
+2. [User Interface design](#user-interface-design)
+    - [Wireframes](#wireframes)
     - [Control panel](#control-panel)
     - [Search panel](#search-panel)
     - [View container](#view-container)
     - [Dialogs](#dialogs)
     - [Toasts](#toasts)
     - [Guided tour](#guided-tour)
-3. [SCM and git](#scm-and-git)
+3. [New technologies](#new-technologies)
+4. [SCM and git](#scm-and-git)
     - [Version numbering](#version-numbering)
     - [GitHub issue tracker](#github-issue-tracker)
     - [Repositories](#repositories)
     - [Branches](#branches)
     - [Git workflow](#git-workflow)
-4. [Technologies](#technologies)
-5. [Add-ons](#add-ons)
-6. [Backend](#backend)
+5. [Backend](#backend)
+6. [Add-ons](#add-ons)
 7. [Legal policy](#legal-policy)
+8. [Official domains](#official-domains)
 
 ## Ideology
 Over the past year a lot of features have been added to MolView. This has caused
 the core to get messed up over time. The MolView 3 core will be rewritten entirely
 focused on providing an clean API for add-ons so that all actual tools can be
-developed independently from the core. This will hopefully keep the core clean.
-It will also enable other programmers and tinkerers to develop their own add-ons.
+developed independently from the core. This will hopefully make the core more
+durable and scalable. It will also enable other programmers and tinkerers to
+develop their own add-ons. Just like the [KISS principle], MolView 3 is pointed
+at avoiding unnecessary confusion or complexity.
 
 ### Purpose
-I think that in order to rethink the architecture we first have to redefine the
-purpose of MolView. Moreover because this has never really been defined at all.
+I believe that in order to rethink the architecture we first have to redefine the
+purpose of MolView. Moreover because this has never really been defined properly.
 
 I'd like to think of MolView as a program for non-experts to view data from
-experts. MolView is intended for, as its name suggests, viewing, and not reading.
-But it's not just viewing you can do in MolView, also modeling. In MolView 2.x
-you can draw structural formula's and convert them to 3D models. Future versions
+experts. MolView is intended for, as its name suggests, viewing (and not reading)
+stuff related to molecules. In MolView 2.x you can also construct molecules by
+drawing a structural formula, this is called drug design. Future versions
 of MolView might also contain tools to model and display [reaction dynamics].
-This leads to these three main fields of interest in MolView:
+To bring all these features to the user, MolView also requires a bit of [computational
+chemistry]. I expect that this subject will be of more importance in the future.
+
+Thus MolView has three main fields of interest:
 
 1. [Molecular graphics]: enable the user to find and view complex data in an intuitive way
 2. [Molecular modeling]: enable the user to perform complex molecular modeling easily
-3. [Computational chemistry]: enable the user to use computational chemistry without having to face its complexity
-    (mainly trough molecular graphics and molecular modeling)
-
-[reaction dynamics]: http://goldbook.iupac.org/R05170.html
-[molecular graphics]: http://goldbook.iupac.org/MT06970.html
-[molecular modeling]: http://goldbook.iupac.org/MT06971.html
-[computational chemistry]: http://goldbook.iupac.org/CT06952.html
+3. [Computational chemistry]: enable the user to use computational chemistry without
+    having to face its complexity (mainly trough molecular graphics and molecular modeling)
 
 ### User interface
+As MolView 3 will have a fully rewritten core and architecture, it will also have
+a redesigned user interface. The main reason for this is scalability. The current
+design is not bad at all but it does not provide much extra space for new tools.
+The new design will be focused on solving this problem. The next chapter contains
+information about which elements and layouts will be used.
+The [Material Design] guidelines are to be used as inspiration for the user interface
+design. There are however a few MolView specific design rules:
 
-## Design
-This section contains information about the MolView 3 design and all of its
-elements.
+1. **Animations:** where Material Design focuses on animations to make the user interface
+    more understandable, MolView focuses on responsiveness and usability as the
+    MolView 3 user interface will be designed for frequent usage. Therefore
+    animations will be reduced to a minimal or even left out in MolView as they
+    slow down the user experience.
+2. **Color:** the design of MolView has evolved from a very dark
+    design over a year ago to a much lighter design right now. This trend will
+    be continued in MolView 3. While shades of white will be used for background
+    colors and shades of black for foreground colors, bright colors like red,
+    green, blue, yellow and orange will be added to apply meaning to the user
+    interface. Therefore there will be no primary color in the user interface
+    like orange in older versions of MolView.
+3. **Transparency:** MolView 3 will only use transparency for one purpose:
+    uniting different superposed user interface components so that the user
+    does not get the feeling of leaving one part of the application for another.
+    This composition should only be applied if the different components do clearly
+    have something in common like a dialog and the default application view.
+4. **Hover effects:** hover effects are commonly left out in modern designs as they
+    do not work on touch devices. But even so, MolView will still be using it as
+    it provides feedback for users with a mouse pointer. In contrast to many
+    application which do use hover effects, hover styles in MolView will be
+    clearly visible so that they can truly enhance the comprehensibility
+    of the users interface.
+5. **Borders and shadows:** borders and shadows are used to separate different
+    user interface elements. Until now, borders have been used more because they
+    provide a crisp and flat separation whereas shadows can make the application
+    appear more blurry. In MolView 3, shadows will be used more extensively
+    in order to add emphasis to focused or top-level elements (combined with transparency)
+    Borders, and more preferably color contrast, will continue to be used as
+    separation between user interface elements. A shadow should have a slightly
+    different hue than the surrounding colors while a border should be colored
+    with a strongly deviating hue.
 
-### Mock-ups
-#### Large displays
-#### Small displays
+## User Interface design
+This chapter contains information about the elements and layouts used in the
+user interface design.
+
+### Wireframes
 
 ### Control panel
 
@@ -97,6 +136,14 @@ embedding views (which is a core element)
 
 ### Guided tour
 
+## New technologies
+### Shadow DOM
+### CSS normalization
+### Event normalization
+### ES6 and Traceur
+### Web manifest
+### Go language
+
 ## SCM and git
 A number of things with respect to SCM and git will change in MolView 3. These changes
 include the way the project is managed, how it is divided into repositories and
@@ -105,8 +152,8 @@ how these repositories are structured.
 ### Version numbering
 Until now, the MolView versioning system has not been well defined. Versions
 below MolView 2 have not been tracked using git at all. MolView 3 will introduce
-[semantic versioning](http://semver.org/). This means each version has three
-numbers (just like in MolView 2.x, but this time with strict rules)
+[semantic versioning]. This means each version has three numbers
+(just like in MolView 2.x, but this time with strict rules)
 Version tags will contain the text `vMAJOR.MINOR.PATCH`:
 
 1. **MAJOR** version when there are incompatible API changes
@@ -190,13 +237,6 @@ These rules are defined in this section.
 1. The `beta` branch should be merged into the `release` branch
 2. The API docs should be regenerated and published online
 
-## Technologies
-### Shadow DOM
-### CSS normalization
-### Event normalization
-### ES6 and Traceur
-### Web manifest
-
 ## Add-ons
 ### API wrappers
 ### Nested Add-ons
@@ -204,10 +244,13 @@ These rules are defined in this section.
 ### Distribution
 
 ## Backend
-### Embedding views
-### Serving metadata
+### Serving HTML content
+### Versioning
+### Caching
 
-### Official domains
+## Legal policy
+
+## Official domains
 
 - `static.molview.org` object storage for all static resources
 - `cod.molview.org` domain for custom COD mirror
@@ -217,6 +260,13 @@ These rules are defined in this section.
 - `docs.molview.org` domain for all (auto-generated) documentation
 - `blog.molview.org` domain for the official MolView blog
 - `www.molview.org` domain for the MolView frontpage
-- `molview.org` (root domain) redirected to `www.molview.org`
+- `molview.org` redirected to `www.molview.org`
+- `molview.com` redirected to `www.molview.org`
 
-## Legal policy
+[KISS principle]: http://en.wikipedia.org/wiki/KISS_principle
+[reaction dynamics]: http://goldbook.iupac.org/R05170.html
+[molecular graphics]: http://goldbook.iupac.org/MT06970.html
+[molecular modeling]: http://goldbook.iupac.org/MT06971.html
+[computational chemistry]: http://goldbook.iupac.org/CT06952.html
+[material design]: http://www.google.com/design/spec/material-design/introduction.html#introduction-goals
+[semantic versioning]: http://semver.org/
