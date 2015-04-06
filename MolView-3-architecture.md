@@ -58,11 +58,10 @@ Thus MolView has three main fields of interest:
     having to face its complexity (mainly trough molecular graphics and molecular modeling)
 
 ### User interface
-As MolView 3 will have a fully rewritten core and architecture, it will also have
-a redesigned user interface. The main reason for this is scalability. The current
-design is not bad at all but it does not provide much extra space for new tools.
-The new design will be focused on solving this problem. The next chapter contains
-information about which elements and layouts will be used.
+As MolView 3 will also have a redesigned user interface. The main reason for this
+is scalability. The current design is not bad at all but it does not provide much
+extra space for new tools. The new design will be focused on solving this problem.
+The next chapter contains information about which elements and layouts will be used.
 The [Material Design] guidelines are to be used as inspiration for the user interface
 design. There are however a few MolView specific design rules:
 
@@ -179,17 +178,27 @@ A recap of it's most important features:
    up-to-date without extra work.
 
 ### Repositories
-The MolView 3 core is stored in the `molview/molview` repository. All
-handwritten documentation is stored in `molview/molview.wiki` and all
-generated documentation will be published using GitHub pages on `docs.molview.org`
-The official MolView blog is stored in `molview/molview-blog`. News updates,
-tutorials and articles will be posted to this Jekyll blog. All add-ons, libraries
-and datasets should be stored in separate repositories. All these repositories
-should follow the naming conventions defined below except when the repository
-has a special name for itself (like MolPad and Splot)
-- `mva-*` MolView Add-on (unique set of features integrated in the UI)
-- `mvl-*` MolView Library (set of functions imported by multiple add-ons)
-- `mvd-*` MolView Data (dataset stored on the MolView static data server)
+The MolView 3 core is stored in the `molview/molview` repository. All repository
+specific documentation will be stored in the `*.wiki` repository provided by
+GitHub (like `molview/molview.wiki`) However, documentation should be written
+alongside the associated code as much as possible, so that it is also useful for
+developers who dig trough the code. This in-line documentation will be published
+on `docs.molview.org` using an HTML documentation generation program.
+The official MolView Blog is based on Jekyll and stored in `molview/molview-blog`.
+
+In order to keep all remaining repositories well organized we distinguish three
+types of repositories. These repositories should follow the naming conventions
+described below unless they already have a specific themselves like MolPad has.
+
+1. **MolView Add-on:** `mva-*` repositories containing an add-on (unique set of
+    features which extends the functionality of the UI or improves the UX) and
+    associated services (like API server plugins)
+2. **MolView Data:** `mvd-*` repositories containing tools and coding in order
+    to manage and make available data which is used in MolView and stored on
+    the MolView static resources server.
+3. **MolView Library:** `mvl-*` repositories containing independent functions,
+    components (like an HTML5 canvas widget) or services (like an API server plugin)
+    which can be re-used in other add-ons.
 
 ### Branches
 All official repositories should contain these three branches:
@@ -199,43 +208,56 @@ All official repositories should contain these three branches:
 
 Optionally, a `gh-pages` branch can be used to publish generated documentation.
 Generated documentation should always be generated from the `release` branch.
-Handwritten documentation should aways be stored in a GitHub wiki.
+Documentation can optionally be stored in a GitHub wiki.
 
 ### Git workflow
-There are a couple of rules to define how the git branches should be utilized.
-These rules are defined in this section.
+This chapter covers the git workflow used inside the MolView project,
+in particular for the core repository. Less critical repositories may use
+less strict rules as long as they meet the deployment requirements.
 
-**When commits are pushed to the dev branch:**
+#### When commits are pushed to the dev branch
+1. Pass all automated tests (recommended but not required)
+2. Execute the build process successfully (highly recommended but not required)
 
-1. It's highly recommended but not required to pass all automated tests before committing
-2. The build script must exit successfully before the push is accepted
+#### When a milestone is finished
+1. Release a potential release candidate
+2. Pass all automated tests successfully
+3. Execute the build process successfully
+4. Merge the `dev` branch into the `beta` branch
+5. Publish a `vX.X.0-beta` version (increment minor version)
 
-**When a milestone is finished:**
-
-1. The `dev` branch should be merged into the `beta` branch
-2. All automated tests must pass before the merge can be completed
-3. A new minor version should be released (reset patch level)
-
-**When a bug is detected in the beta branch:**
-
+#### When an issue appears in the beta branch
 1. Freeze `release` branch until this issue is resolved
 2. Report bug in GitHub issue tracker
 3. Review bug (add to milestone if there are multiple pending bugs)
 4. Solve issue (2 options)
-    - Small patches by admins
-        1. Fix bug in the `beta` branch
-        2. Merge `beta` branch back into the `dev` branch
-    - Large patches (requiring multiple commits)
-        1. Fix bug in separate branch called `issue-GITHUB_ISSUE_NUMBER`
-        2. Create pull-request to merge the issue branch into the `beta` branch
-        3. Repository admin reviews pull-requests
-        4. Pull-request is closed and issue branch is deleted
-5. Release patched version in `beta` branch
+    - Small patches by maintainers
+        1. Patch bug directly in the `beta` branch
+    - Large patches (which require multiple commits)
+        1. Patch bug in separate branch called `issue-GITHUB_ISSUE_NUMBER`
+        2. Manually merge the patch into the `beta` branch
+            (or using a pull-request when collaborating with multiple developers)
+5. Publish `vX.X.0-beta.X` or `vX.X.0-rc.X` version in the `beta` branch
+    (increment beta or release candidate version)
+6. Merge `beta` branch back into the `dev` branch
 
-**When the beta branch has proven to be stable:**
+#### When the beta version has proven to be stable
+1. Publish `vX.X.X-rc` version (release candidate)
 
-1. The `beta` branch should be merged into the `release` branch
-2. The API docs should be regenerated and published online
+#### When the release candidate is ready for its final release
+1. Merge `beta` branch into the `release` branch
+2. Release `vX.X.0` version
+
+#### When an issue appears in the release branch
+1. Report bug in GitHub issue tracker
+2. Decide whether the issue is fatal for the stable version
+    - Either fix issue in the beta branch (which should also contain the issue)
+    - Or apply a **hotfix:**
+        1. Patch bug in separate branch called `hotfix-GITHUB_ISSUE_NUMBER`
+        2. Manually merge the hotfix into the `release` branch
+            (or using a pull-request when collaborating with multiple developers)
+        3. Merge the `release` branch into the `beta` branch and the `dev` branch.
+        4. Release `vX.X.X` version (increment patch level)
 
 ## Add-ons
 ### API wrappers
@@ -244,22 +266,34 @@ These rules are defined in this section.
 ### Distribution
 
 ## Backend
-### Serving HTML content
-### Versioning
-### Caching
+### Piwik
+### Dokku
+### CloudFlare
+### Object storage
+#### Migrations
+#### API compatibility
+### API server
+#### Deployment
+#### Versioning
+#### Depreciation
+#### Caching
+### Web application endpoints
+### JSDoc
+The [JSDoc3 Bootstrap] template for [JSDoc] will be used to publish documentation
+which is formatted according to the JSDoc3 definition on `docs.molview.org`
 
 ## Legal policy
 
 ## Official domains
 
-- `static.molview.org` object storage for all static resources
-- `cod.molview.org` domain for custom COD mirror
-- `api.molview.org` domain for all server-side APIs (contains beta and release APIs)
-- `app.molview.org` domain for the deployment of the release core
-- `beta.molview.org` domain for the deployment of the beta core
-- `docs.molview.org` domain for all (auto-generated) documentation
-- `blog.molview.org` domain for the official MolView blog
-- `www.molview.org` domain for the MolView frontpage
+- `piwik.molview.org` Piwik server
+- `static.molview.org` Object storage
+- `api.molview.org` API server (contains all supported API versions)
+- `app.molview.org` Endpoint for the release core
+- `beta.molview.org` Endpoint for the beta core
+- `docs.molview.org` All (auto-generated) documentation
+- `blog.molview.org` The official MolView blog
+- `www.molview.org` The MolView frontpage
 - `molview.org` redirected to `www.molview.org`
 - `molview.com` redirected to `www.molview.org`
 
@@ -270,3 +304,5 @@ These rules are defined in this section.
 [computational chemistry]: http://goldbook.iupac.org/CT06952.html
 [material design]: http://www.google.com/design/spec/material-design/introduction.html#introduction-goals
 [semantic versioning]: http://semver.org/
+[jsdoc]: http://usejsdoc.org/
+[jsdoc3 bootstrap]: https://github.com/alivedise/jsdoc3-bootstrap
