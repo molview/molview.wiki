@@ -15,7 +15,7 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.48.5 r10040"
-   sodipodi:docname="MolView3-desktop.svg"
+   sodipodi:docname="MolView3-ribbon-desktop.svg"
    inkscape:export-filename="/home/herman/Pictures/molview/v3.0.0/mockup-jmol.png"
    inkscape:export-xdpi="90"
    inkscape:export-ydpi="90">
@@ -495,15 +495,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1"
-     inkscape:cx="416.93077"
-     inkscape:cy="763.27509"
+     inkscape:cx="857.93077"
+     inkscape:cy="641.27509"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
      inkscape:window-width="1920"
-     inkscape:window-height="1025"
-     inkscape:window-x="-2"
-     inkscape:window-y="32"
+     inkscape:window-height="1023"
+     inkscape:window-x="-1"
+     inkscape:window-y="33"
      inkscape:window-maximized="1"
      inkscape:snap-nodes="true"
      inkscape:snap-bbox="false"
@@ -535,7 +535,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -700,6 +700,14 @@
        x="4.0142797e-07"
        y="175"
        transform="matrix(1.0000004,0,0,2.3986046,64.00408,-32.521346)" />
+    <image
+       sodipodi:absref="/home/herman/Repos/molview.wiki/artwork/MolView3/caffeine-2D.png"
+       xlink:href="caffeine-2D.png"
+       width="900.00031"
+       height="2163.3372"
+       id="image5918"
+       x="94.004089"
+       y="390.93445" />
     <rect
        style="fill:#000000;fill-opacity:1;stroke:#c6c6c6;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
        id="rect5336"
@@ -709,19 +717,13 @@
        y="175"
        transform="matrix(1.0000004,0,0,2.3986046,64.00408,-32.521346)" />
     <image
-       y="402.22571"
-       x="1054.0044"
-       id="image5642"
-       xlink:href="file:///home/herman/Repos/molview.wiki/mockups/MolView3/caffeine-3D.png"
+       sodipodi:absref="/home/herman/Repos/molview.wiki/artwork/MolView3/caffeine-3D.png"
+       xlink:href="caffeine-3D.png"
+       width="900.00037"
        height="2140.7546"
-       width="900.00037" />
-    <image
-       y="390.93445"
-       x="94.004089"
-       id="image5918"
-       xlink:href="file:///home/herman/Repos/molview.wiki/mockups/MolView3/caffeine-2D.png"
-       height="2163.3372"
-       width="900.00031" />
+       id="image5642"
+       x="1054.0044"
+       y="402.22571" />
   </g>
   <g
      inkscape:groupmode="layer"
@@ -1578,7 +1580,7 @@
          inkscape:transform-center-y="-1.1284511" />
       <path
          transform="matrix(1.6714295,0,0,5.6127037,99.796946,-150.98793)"
-         d="m 12,3.5 a 3.5,2.5 0 1 1 -7,0 3.5,2.5 0 1 1 7,0 z"
+         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
          sodipodi:ry="2.5"
          sodipodi:rx="3.5"
          sodipodi:cy="3.5"
@@ -1588,7 +1590,7 @@
          sodipodi:type="arc" />
       <path
          transform="matrix(1.6714295,0,0,5.6127037,106.94695,-121.36535)"
-         d="m 12,3.5 a 3.5,2.5 0 1 1 -7,0 3.5,2.5 0 1 1 7,0 z"
+         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
          sodipodi:ry="2.5"
          sodipodi:rx="3.5"
          sodipodi:cy="3.5"
@@ -1598,7 +1600,7 @@
          sodipodi:type="arc" />
       <path
          transform="matrix(1.6714295,0,0,5.6127037,92.646942,-121.36535)"
-         d="m 12,3.5 a 3.5,2.5 0 1 1 -7,0 3.5,2.5 0 1 1 7,0 z"
+         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
          sodipodi:ry="2.5"
          sodipodi:rx="3.5"
          sodipodi:cy="3.5"
@@ -1608,7 +1610,7 @@
          sodipodi:type="arc" />
       <path
          transform="matrix(1.6714295,0,0,5.6127037,106.94695,-121.36535)"
-         d="m 12,3.5 a 3.5,2.5 0 1 1 -7,0 3.5,2.5 0 1 1 7,0 z"
+         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
          sodipodi:ry="2.5"
          sodipodi:rx="3.5"
          sodipodi:cy="3.5"
@@ -1627,7 +1629,7 @@
          ry="0" />
       <path
          transform="matrix(1.6714295,0,0,5.6127037,92.646942,-121.36535)"
-         d="m 12,3.5 a 3.5,2.5 0 1 1 -7,0 3.5,2.5 0 1 1 7,0 z"
+         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
          sodipodi:ry="2.5"
          sodipodi:rx="3.5"
          sodipodi:cy="3.5"
@@ -1637,7 +1639,7 @@
          sodipodi:type="arc" />
       <path
          transform="matrix(1.6714295,0,0,5.6127037,99.796946,-150.98793)"
-         d="m 12,3.5 a 3.5,2.5 0 1 1 -7,0 3.5,2.5 0 1 1 7,0 z"
+         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
          sodipodi:ry="2.5"
          sodipodi:rx="3.5"
          sodipodi:cy="3.5"
