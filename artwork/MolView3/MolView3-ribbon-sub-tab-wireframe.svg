@@ -15,10 +15,10 @@
    id="svg2"
    version="1.1"
    inkscape:version="0.48.5 r10040"
-   sodipodi:docname="MolView3-ribbon-wireframe.svg"
-   inkscape:export-filename="/home/herman/Pictures/molview/v3.0/mockup-wireframe.png"
-   inkscape:export-xdpi="450"
-   inkscape:export-ydpi="450">
+   sodipodi:docname="MolView3-ribbon-sub-tab-wireframe.svg"
+   inkscape:export-filename="/home/herman/Pictures/molview/v3.0/wireframe-sub-tab.png"
+   inkscape:export-xdpi="180"
+   inkscape:export-ydpi="180">
   <defs
      id="defs4">
     <linearGradient
@@ -109,39 +109,6 @@
          offset="1"
          id="stop4045-7-3-2-8" />
     </linearGradient>
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient4041-4-3-0-6"
-       id="radialGradient4294"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(1,0,0,0.71428571,0,1)"
-       cx="7.4998412"
-       cy="2.4999309"
-       fx="7.4998412"
-       fy="2.4999309"
-       r="3.5" />
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient4041-4-3-0-9"
-       id="radialGradient4296"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(1,0,0,0.71428571,0,1)"
-       cx="7.4998412"
-       cy="2.4999309"
-       fx="7.4998412"
-       fy="2.4999309"
-       r="3.5" />
-    <radialGradient
-       inkscape:collect="always"
-       xlink:href="#linearGradient4041-4-3-0-8"
-       id="radialGradient4298"
-       gradientUnits="userSpaceOnUse"
-       gradientTransform="matrix(1,0,0,0.71428571,0,1)"
-       cx="7.4998412"
-       cy="2.4999309"
-       fx="7.4998412"
-       fy="2.4999309"
-       r="3.5" />
     <filter
        color-interpolation-filters="sRGB"
        inkscape:label="Drop Shadow TabPage"
@@ -435,6 +402,83 @@
          result="composite2"
          id="feComposite4013-3-7" />
     </filter>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4041-4-3-0-6-2"
+       id="radialGradient4294-8"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,0.71428571,0,1)"
+       cx="7.4998412"
+       cy="2.4999309"
+       fx="7.4998412"
+       fy="2.4999309"
+       r="3.5" />
+    <linearGradient
+       id="linearGradient4041-4-3-0-6-2">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop4043-4-0-3-81-1" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop4045-7-3-2-5-8" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4041-4-3-0-9-5"
+       id="radialGradient4296-5"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,0.71428571,0,1)"
+       cx="7.4998412"
+       cy="2.4999309"
+       fx="7.4998412"
+       fy="2.4999309"
+       r="3.5" />
+    <linearGradient
+       id="linearGradient4041-4-3-0-9-5">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop4043-4-0-3-8-0" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop4045-7-3-2-6-4" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient4041-4-3-0-8-5"
+       id="radialGradient4298-3"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(1,0,0,0.71428571,0,1)"
+       cx="7.4998412"
+       cy="2.4999309"
+       fx="7.4998412"
+       fy="2.4999309"
+       r="3.5" />
+    <linearGradient
+       id="linearGradient4041-4-3-0-8-5">
+      <stop
+         style="stop-color:#ffffff;stop-opacity:1;"
+         offset="0"
+         id="stop4043-4-0-3-4-1" />
+      <stop
+         style="stop-color:#000000;stop-opacity:0;"
+         offset="1"
+         id="stop4045-7-3-2-8-1" />
+    </linearGradient>
+    <radialGradient
+       r="3.5"
+       fy="2.4999309"
+       fx="7.4998412"
+       cy="2.4999309"
+       cx="7.4998412"
+       gradientTransform="matrix(1,0,0,0.71428571,0,1)"
+       gradientUnits="userSpaceOnUse"
+       id="radialGradient3123"
+       xlink:href="#linearGradient4041-4-3-0-8-5"
+       inkscape:collect="always" />
   </defs>
   <sodipodi:namedview
      id="base"
@@ -443,9 +487,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="2"
-     inkscape:cx="133.44489"
-     inkscape:cy="702.00413"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="258.58209"
+     inkscape:cy="678.04795"
      inkscape:document-units="px"
      inkscape:current-layer="layer2"
      showgrid="false"
@@ -490,48 +534,22 @@
     </rdf:RDF>
   </metadata>
   <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Grid"
+     style="display:inline">
+    <path
+       d="M 0,0 0,800 M 10,0 10,800 M 20,0 20,800 M 30,0 30,800 M 40,0 40,800 M 50,0 50,800 M 60,0 60,800 M 70,0 70,800 M 80,0 80,800 M 90,0 90,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 M 0,0 1200,0 M 0,10 1200,10 M 0,20 1200,20 M 0,30 1200,30 M 0,40 1200,40 M 0,50 1200,50 M 0,60 1200,60 M 0,70 1200,70 M 0,80 1200,80 M 0,90 1200,90 M 0,100 1200,100 M 0,110 1200,110 M 0,120 1200,120 M 0,130 1200,130 M 0,140 1200,140 M 0,150 1200,150 M 0,160 1200,160 M 0,170 1200,170 M 0,180 1200,180 M 0,190 1200,190 M 0,200 1200,200 M 0,210 1200,210 M 0,220 1200,220 M 0,230 1200,230 M 0,240 1200,240 M 0,250 1200,250 M 0,260 1200,260 M 0,270 1200,270 M 0,280 1200,280 M 0,290 1200,290 M 0,300 1200,300 M 0,310 1200,310 M 0,320 1200,320 M 0,330 1200,330 M 0,340 1200,340 M 0,350 1200,350 M 0,360 1200,360 M 0,370 1200,370 M 0,380 1200,380 M 0,390 1200,390 M 0,400 1200,400 M 0,410 1200,410 M 0,420 1200,420 M 0,430 1200,430 M 0,440 1200,440 M 0,450 1200,450 M 0,460 1200,460 M 0,470 1200,470 M 0,480 1200,480 M 0,490 1200,490 M 0,500 1200,500 M 0,510 1200,510 M 0,520 1200,520 M 0,530 1200,530 M 0,540 1200,540 M 0,550 1200,550 M 0,560 1200,560 M 0,570 1200,570 M 0,580 1200,580 M 0,590 1200,590 M 0,600 1200,600 M 0,610 1200,610 M 0,620 1200,620 M 0,630 1200,630 M 0,640 1200,640 M 0,650 1200,650 M 0,660 1200,660 M 0,670 1200,670 M 0,680 1200,680 M 0,690 1200,690 M 0,700 1200,700 M 0,710 1200,710 M 0,720 1200,720 M 0,730 1200,730 M 0,740 1200,740 M 0,750 1200,750 M 0,760 1200,760 M 0,770 1200,770 M 0,780 1200,780 M 0,790 1200,790 M 0,800 l 1200,0"
+       style="fill:none;stroke:#808080;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+       id="path4112"
+       inkscape:connector-curvature="0" />
+  </g>
+  <g
      inkscape:label="Ribbon"
      inkscape:groupmode="layer"
      id="layer1"
      transform="matrix(0.99999965,0,0,0.41690907,-64.004058,-266.44151)"
-     style="fill:#eeeeee;fill-opacity:1;stroke:none;display:inline">
-    <path
-       style="fill:#ffffff;fill-opacity:1;stroke:none;filter:url(#filter4231)"
-       d="m 514.00425,735.03201 17,-71.95814 c 2,-9.59442 4.12798,-11.99302 8,-11.99302 l 150.00005,0 c 4,0 6,2.3986 8.00001,11.99302 l 17,71.95814 0,23.98605 -200.00006,0 z"
-       id="path3063-0"
-       inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccccccccc" />
-    <path
-       style="fill:#f5f5f5;fill-opacity:1;stroke:none;filter:url(#filter4231)"
-       d="m 214.00414,735.03091 17,-71.95814 c 2,-9.59442 4.12798,-11.99302 8,-11.99302 l 60.00002,0 c 4,0 6,2.3986 8.00001,11.99302 l 17,71.95814 0,23.98605 -110.00003,0 z"
-       id="path3063"
-       inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccccccccc" />
-    <path
-       style="fill:#ffffff;fill-opacity:1;stroke:none;filter:url(#filter4231)"
-       d="m 409.00421,735.03091 17,-71.95814 c 2,-9.59442 4.12798,-11.99302 8,-11.99302 l 75.00003,10e-4 c 4,0 6,2.3986 8.00001,11.99302 l 17,71.95814 0,23.98605 -125.00004,-10e-4 z"
-       id="path3063-09"
-       inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccccccccc" />
-    <path
-       style="fill:#ffffff;fill-opacity:1;stroke:none;display:inline;filter:url(#filter4231)"
-       d="m 304.00416,735.03091 17,-71.95814 c 2,-9.59441 4.12798,-11.99302 8.00001,-11.99302 l 75.00003,0 c 4,0 6,2.39861 8.00001,11.99302 l 17,71.95814 0,23.98605 -125.00005,0 z"
-       id="path3063-09-4"
-       inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccccccccc" />
-    <text
-       sodipodi:linespacing="125%"
-       id="text4772-9"
-       y="459.11105"
-       x="377.89963"
-       style="font-size:61.94973373px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#9e9e9e;fill-opacity:1;stroke:none;font-family:Sans"
-       xml:space="preserve"
-       transform="scale(0.64568508,1.5487426)"><tspan
-         style="font-size:30.97486687px;fill:#9e9e9e;fill-opacity:1"
-         y="459.11105"
-         x="377.89963"
-         id="tspan4774-0"
-         sodipodi:role="line">Start</tspan></text>
+     style="fill:#eeeeee;fill-opacity:1;stroke:none;display:inline;opacity:1">
     <g
        id="g4500"
        transform="matrix(0.49999997,0,0,0.49999997,103.00207,702.12019)">
@@ -550,7 +568,7 @@
        id="g4801"
        transform="translate(-30.000011,671.60807)" />
     <path
-       style="fill:#bdbdbd;fill-opacity:1;stroke:none"
+       style="fill:#212121;fill-opacity:1;stroke:none"
        d="m 614.00427,651.07975 5,41.97558 -5,41.97558 -1,0 5,-41.97558 -5,-41.97558 z"
        id="path3881"
        inkscape:connector-curvature="0"
@@ -598,58 +616,14 @@
          d="M 19.35,10.04 C 18.67,6.59 15.64,4 12,4 9.11,4 6.6,5.64 5.35,8.04 2.34,8.36 0,10.91 0,14 c 0,3.31 2.69,6 6,6 h 13 c 2.76,0 5,-2.24 5,-5 0,-2.64 -2.05,-4.78 -4.65,-4.96 z M 10,17 6.5,13.5 7.91,12.09 10,14.17 15.18,9 16.59,10.41 10,17 z"
          style="fill:#212121;fill-opacity:1" />
     </g>
-  </g>
-  <g
-     inkscape:groupmode="layer"
-     id="layer3"
-     inkscape:label="StartTab"
-     style="display:inline"
-     transform="translate(0,-279.99995)">
-    <path
-       transform="matrix(0.99999965,0,0,0.41690907,-64.004058,293.55794)"
-       style="fill:#ffffff;fill-opacity:1;stroke:none;filter:url(#filter4003-5)"
-       d="m 209.00413,63.422837 c 4,0 6,-4.797209 10,-21.587441 l 12.00001,-50.3706989 c 2.2188,-9.3135421 4.12798,-11.9930201 8,-11.9930201 l 60.00002,0 c 4,0 6,2.3986 8.00001,11.9930201 l 12,50.3706989 c 4,16.790232 6,21.587441 10,21.587441 l 935.00033,0.0011 0,323.811613 -1200.00042,-10e-4 0,-323.811612 z"
-       id="path3063-6"
-       inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccscccccccccc" />
-    <text
-       sodipodi:linespacing="125%"
-       id="text4772-9-0"
-       y="309.99948"
-       x="180"
-       style="font-size:40.00000381px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#2e2e2e;fill-opacity:1;stroke:none;font-family:Sans"
-       xml:space="preserve"><tspan
-         style="font-size:20.00000191px;fill:#2e2e2e;fill-opacity:1"
-         y="309.99948"
-         x="180"
-         id="tspan4774-0-4"
-         sodipodi:role="line">Start</tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-size:10px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
-       x="396.25"
-       y="349.24948"
-       id="text4194"
-       sodipodi:linespacing="125%"><tspan
-         sodipodi:role="line"
-         id="tspan4196"
-         x="396.25"
-         y="349.24948" /></text>
-  </g>
-  <g
-     inkscape:groupmode="layer"
-     id="layer6"
-     inkscape:label="Overlay"
-     style="display:inline"
-     transform="translate(0,-279.99995)">
     <g
-       style="fill:#eeeeee;fill-opacity:1;stroke:none"
+       style="fill:#eeeeee;fill-opacity:1;stroke:none;display:inline"
        id="g4284"
-       transform="matrix(0.99999965,0,0,0.41690907,-94.004056,348.55802)">
+       transform="translate(-30.00001,803.53262)">
       <path
          id="path3958"
          sodipodi:type="star"
-         style="fill:none;stroke:#000000;stroke-width:1.23712122;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+         style="fill:none;stroke:#000000;stroke-width:1.23712121999999991;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
          sodipodi:sides="3"
          sodipodi:cx="8"
          sodipodi:cy="8"
@@ -701,7 +675,7 @@
          sodipodi:cy="3.5"
          sodipodi:cx="8.5"
          id="path3842-6-7-9"
-         style="fill:url(#radialGradient4294);fill-opacity:1;fill-rule:evenodd;stroke:none"
+         style="fill:url(#radialGradient4294-8);fill-opacity:1;fill-rule:evenodd;stroke:none"
          sodipodi:type="arc" />
       <rect
          style="color:#000000;fill:none;stroke:none;stroke-width:7;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
@@ -720,7 +694,7 @@
          sodipodi:cy="3.5"
          sodipodi:cx="8.5"
          id="path3842-6-7-9-9"
-         style="fill:url(#radialGradient4296);fill-opacity:1;fill-rule:evenodd;stroke:none"
+         style="fill:url(#radialGradient4296-5);fill-opacity:1;fill-rule:evenodd;stroke:none"
          sodipodi:type="arc" />
       <path
          transform="matrix(1.6714295,0,0,5.6127037,99.796946,-150.98793)"
@@ -730,17 +704,55 @@
          sodipodi:cy="3.5"
          sodipodi:cx="8.5"
          id="path3842-6-7-9-4"
-         style="fill:url(#radialGradient4298);fill-opacity:1;fill-rule:evenodd;stroke:none"
+         style="fill:url(#radialGradient3123);fill-opacity:1;fill-rule:evenodd;stroke:none"
          sodipodi:type="arc" />
     </g>
+    <path
+       inkscape:connector-curvature="0"
+       style="fill:none;stroke:#212121;stroke-width:1.54874317;stroke-opacity:1;display:inline;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 239.00414,651.08085 c -3.87203,0 -6,2.39862 -8.00001,11.99303 l -17,71.95813 90.00003,0 10.00001,-42.35036 -7,-29.60777 c -2.00002,-9.59441 -4,-11.99303 -8.00001,-11.99303 l -60.00002,0 z"
+       id="path3897" />
+    <path
+       inkscape:connector-curvature="0"
+       style="fill:none;stroke:#212121;stroke-width:1.54874317;stroke-opacity:1;display:inline;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 329.00417,651.08085 c -3.87203,0 -6,2.39862 -8,11.99303 l -17.00001,71.95813 105.00004,0 10,-42.35036 -7,-29.60777 c -2.00001,-9.59441 -3.99999,-11.99303 -8,-11.99303 l -75.00003,0 z"
+       id="path3897-6" />
+    <path
+       inkscape:connector-curvature="0"
+       style="fill:none;stroke:#212121;stroke-width:1.54874317;stroke-opacity:1;display:inline;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 434.00421,651.08085 c -3.87203,0 -6,2.39862 -8,11.99303 l -17.00001,71.95813 100.00004,0 c 1,0 1.875,-0.26234 2.6875,-0.97443 0.8125,-0.71209 1.5625,-1.87391 2.3125,-3.52295 0.75,-1.64904 1.5,-3.7853 2.3125,-6.59616 0.8125,-2.81087 1.6875,-6.29634 2.6875,-10.4939 l 4.96875,-20.83787 -6.96875,-29.53282 c -2,-9.59441 -3.99999,-11.99303 -8,-11.99303 l -75.00003,0 z"
+       id="path3897-6-0" />
+    <path
+       style="fill:none;stroke:#212121;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 550,40 445,40"
+       id="path3345"
+       inkscape:connector-curvature="0"
+       transform="matrix(1.0000004,0,0,2.3986046,64.00408,639.08782)" />
   </g>
   <g
      inkscape:groupmode="layer"
-     id="layer2"
-     inkscape:label="Grid">
+     id="layer3"
+     inkscape:label="SubTab"
+     style="display:inline;opacity:1"
+     transform="translate(0,-279.99995)">
     <path
-       d="M 0,0 0,800 M 10,0 10,800 M 20,0 20,800 M 30,0 30,800 M 40,0 40,800 M 50,0 50,800 M 60,0 60,800 M 70,0 70,800 M 80,0 80,800 M 90,0 90,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 m 10,-800 0,800 M 0,0 1200,0 M 0,10 1200,10 M 0,20 1200,20 M 0,30 1200,30 M 0,40 1200,40 M 0,50 1200,50 M 0,60 1200,60 M 0,70 1200,70 M 0,80 1200,80 M 0,90 1200,90 M 0,100 1200,100 M 0,110 1200,110 M 0,120 1200,120 M 0,130 1200,130 M 0,140 1200,140 M 0,150 1200,150 M 0,160 1200,160 M 0,170 1200,170 M 0,180 1200,180 M 0,190 1200,190 M 0,200 1200,200 M 0,210 1200,210 M 0,220 1200,220 M 0,230 1200,230 M 0,240 1200,240 M 0,250 1200,250 M 0,260 1200,260 M 0,270 1200,270 M 0,280 1200,280 M 0,290 1200,290 M 0,300 1200,300 M 0,310 1200,310 M 0,320 1200,320 M 0,330 1200,330 M 0,340 1200,340 M 0,350 1200,350 M 0,360 1200,360 M 0,370 1200,370 M 0,380 1200,380 M 0,390 1200,390 M 0,400 1200,400 M 0,410 1200,410 M 0,420 1200,420 M 0,430 1200,430 M 0,440 1200,440 M 0,450 1200,450 M 0,460 1200,460 M 0,470 1200,470 M 0,480 1200,480 M 0,490 1200,490 M 0,500 1200,500 M 0,510 1200,510 M 0,520 1200,520 M 0,530 1200,530 M 0,540 1200,540 M 0,550 1200,550 M 0,560 1200,560 M 0,570 1200,570 M 0,580 1200,580 M 0,590 1200,590 M 0,600 1200,600 M 0,610 1200,610 M 0,620 1200,620 M 0,630 1200,630 M 0,640 1200,640 M 0,650 1200,650 M 0,660 1200,660 M 0,670 1200,670 M 0,680 1200,680 M 0,690 1200,690 M 0,700 1200,700 M 0,710 1200,710 M 0,720 1200,720 M 0,730 1200,730 M 0,740 1200,740 M 0,750 1200,750 M 0,760 1200,760 M 0,770 1200,770 M 0,780 1200,780 M 0,790 1200,790 M 0,800 l 1200,0"
-       style="fill:none;fill-opacity:0.75000000000000000;fill-rule:evenodd;stroke:#000000;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:0.5;stroke-width:0.29999999999999999pt"
-       id="path4112" />
+       transform="matrix(0.99999965,0,0,0.41690907,-64.004058,293.55794)"
+       style="fill:none;stroke:#212121;stroke-opacity:1;stroke-width:1.54874317;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 509.00424,63.423926 c 4,0 6,-4.797209 10,-21.587441 l 12.00001,-50.3706987 c 2.2188,-9.3135383 4.12798,-11.9930203 8,-11.9930203 l 150.00005,0 c 4,0 6,2.3986 8.00001,11.9930201 l 12,50.3706989 c 4,16.790232 6,21.587441 10,21.587441 l 545.00019,2.2e-5 0,335.804632 -1200.00042,0 0,-335.804654 z"
+       id="path3063-6"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccscccccccccc" />
+    <text
+       sodipodi:linespacing="125%"
+       id="text4772-9-0"
+       y="309.99948"
+       x="180"
+       style="font-size:40.00000381000000260px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#212121;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:20.00000191000000171px;fill:#212121;fill-opacity:1"
+         y="309.99948"
+         x="180"
+         id="tspan4774-0-4"
+         sodipodi:role="line">Start</tspan></text>
   </g>
 </svg>
