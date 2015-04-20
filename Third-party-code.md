@@ -35,7 +35,7 @@ used to build MolView including [Grunt](http://gruntjs.com/) and [Bower](http://
 Notes
 -----
 ### Ketcher
-We stripped the *chem* module from Ketcher in order to use for reading and
+I stripped the *chem* module from Ketcher in order to use it for reading and
 writing chemical table files and generating SMILES in MolPad.
 
 ### GLmol

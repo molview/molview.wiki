@@ -19,6 +19,6 @@ Table of Contents
 - **[[Home|Home]]**
 - **[[Third party code|Third-party-code]]**
 - **[[Roadmap|Roadmap]]**
-  - [[MolView 3 architecture|MolView-3-architecture]]
+  - [[MolView3 draft|MolView3-draft]]
   - [[Reaction dynamics|Reaction-dynamics]]
   - [[Emscripten applications|Emscripten-applications]]

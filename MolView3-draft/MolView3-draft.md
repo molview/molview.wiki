@@ -1,5 +1,8 @@
-MolView 3 architecture
-======================
+MolView 3 draft
+===============
+
+**THIS IS WORK IN PROGRESS**
+
 This document contains details concerning the MolView 3 architecture. MolView 3
 is the next major version of MolView which includes many improvements regarding
 internal architecture and future scalability.
@@ -229,10 +232,10 @@ This chapter describes the project management changes under MolView 3.
 
 ### Version numbering
 Until now, the MolView versioning system has not been well defined. Versions
-below MolView 2 have not been tracked using git at all. MolView 3 will introduce
-[semantic versioning]. This means each version has three numbers
-(just like in MolView 2.x, but this time with strict rules)
-Version tags will contain the text `vMAJOR.MINOR.PATCH`:
+below MolView 2 have not been tracked using git at all. MolView 3 will start
+using [semantic versioning]. This means each version has three numbers
+(just like in MolView 2.x, but this time using some rules)
+Version tags should contain the text `vMAJOR.MINOR.PATCH`:
 
 1. **MAJOR** version when there are incompatible API changes
 2. **MINOR** version when there are backward compatible API changes
@@ -240,8 +243,6 @@ Version tags will contain the text `vMAJOR.MINOR.PATCH`:
 
 In this case the API refers to everything directly related to building add-ons
 and modules (more about add-ons and modules later)
-All MolView repositories should honor this numbering system so we can handle
-add-on and module dependencies smoothly.
 
 ### GitHub issue tracker
 Starting with MolView 3, I want to fully exploit the power of the GitHub issue tracker.
@@ -265,7 +266,7 @@ developers who dig trough the code. This in-line documentation will be published
 on `docs.molview.org` using an HTML documentation generation program.
 The official MolView Blog is based on Jekyll and stored in `molview/molview-blog`.
 
-In order to keep all remaining repositories well organized we distinguish three
+In order to keep all remaining repositories well organized I distinguish three
 types of repositories. These repositories should follow the naming conventions
 described below unless they already have a specific themselves like MolPad has.
 

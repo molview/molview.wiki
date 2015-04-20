@@ -19,7 +19,7 @@ converted to JavaScript.
 
 3D coordinate generation
 ------------------------
-In order to achieve 3D coordinate generation we have to use more advanced
+In order to achieve 3D coordinate generation you have to use more advanced
 libraries. Below is a list of Open-Source cheminformatics toolkits which support
 3D coordinate generation and are still being maintained actively.
 
@@ -31,7 +31,7 @@ libraries. Below is a list of Open-Source cheminformatics toolkits which support
 Fortran programs
 ----------------
 A lot of scientific libraries are [written in Fortran](http://arstechnica.com/science/2014/05/scientific-computings-future-can-any-coding-language-top-a-1950s-behemoth/).
-In order to compile them to JavaScript using Emscripten we will have to find
+In order to compile them to JavaScript using Emscripten you will have to find
 a way to compile the Fortran code into LLVM bitcode. This can be done using
 [DragonEgg](http://dragonegg.llvm.org/).
 

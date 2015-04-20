@@ -1,22 +1,21 @@
 Roadmap
 =======
-We have many future plans for MolView! Not only do we want to implement new
-features on top of the features we already have. We also want to create a whole
+I have many future plans for MolView! Not only do I want to implement new
+features on top of the current features. I also want to create a whole
 new architecture so everyone with a little knowledge about programming and a lot
 of interest in chemistry can build add-ons and share them with others.
 Feel free to contact <info@molview.org> if you have ideas you think should be
 added to this page.
 
-New architecture
-----------------
+Next version
+------------
 The next major version of MolView, MolView 3, will will be entirely rewritten in
 order to make MolView more sustainable and suitable for new features.
-I'm currently working out the MolView 3 architecture in the
-[[MolView 3 architecture|MolView-3-architecture]] document.
+I'm currently working out a draft for this version: [[MolView3 draft|MolView3-draft]].
 
 Features
 --------
-This section contains a list of features we want to add to MolView sometime soon.
+This section contains a list of features I want to add to MolView sometime soon.
 These features will be added to the GitHub issue tracker and bundled using
 milestones in order keep track of progress. All features in this list are
 formulated as [User Stories](http://scrummethodology.com/scrum-user-stories/)
