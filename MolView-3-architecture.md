@@ -8,7 +8,7 @@ Table of Contents
 =================
 1. [Ideology](#ideology)
     - [Purpose](#purpose)
-    - [User interface](#user-interface)
+    - [User Interface](#user-interface)
 2. [User Interface design](#user-interface-design)
     - [Wireframes](#wireframes)
     - [Control panel](#control-panel)
@@ -17,17 +17,30 @@ Table of Contents
     - [Dialogs](#dialogs)
     - [Toasts](#toasts)
     - [Guided tour](#guided-tour)
-3. [New technologies](#new-technologies)
-4. [SCM and git](#scm-and-git)
+3. [Core features](#core-features)
+4. [Infrastructure](#infrastructure)
+5. [Add-on API](#add-on-api)
+6. [Project management](#project-management)
     - [Version numbering](#version-numbering)
     - [GitHub issue tracker](#github-issue-tracker)
     - [Repositories](#repositories)
     - [Branches](#branches)
     - [Git workflow](#git-workflow)
-5. [Backend](#backend)
-6. [Add-ons](#add-ons)
-7. [Legal policy](#legal-policy)
-8. [Official domains](#official-domains)
+7. [Continuous Integration](#continuous-integration)
+8. [Code style guide](#code-style-guide)
+9. [Official domains](#official-domains)
+
+[KISS principle]: http://en.wikipedia.org/wiki/KISS_principle
+[reaction dynamics]: http://goldbook.iupac.org/R05170.html
+[molecular graphics]: http://goldbook.iupac.org/MT06970.html
+[molecular modeling]: http://goldbook.iupac.org/MT06971.html
+[computational chemistry]: http://goldbook.iupac.org/CT06952.html
+[material design]: http://www.google.com/design/spec/material-design/
+[cards]: http://www.google.com/design/spec/components/cards.html
+[semantic versioning]: http://semver.org/
+[Piwik]: http://piwik.org/
+[JSDoc]: http://usejsdoc.org/
+[JSDoc3 Bootstrap]: https://github.com/alivedise/jsdoc3-bootstrap
 
 ## Ideology
 Over the past year a lot of features have been added to MolView. This has caused
@@ -52,12 +65,12 @@ chemistry]. I expect that this subject will be of more importance in the future.
 
 Thus MolView has three main fields of interest:
 
-1. [Molecular graphics]: enable the user to find and view complex data in an intuitive way
+1. [Molecular graphics]: enable the user to explore complex data in an intuitive way
 2. [Molecular modeling]: enable the user to perform complex molecular modeling easily
 3. [Computational chemistry]: enable the user to use computational chemistry without
     having to face its complexity (mainly trough molecular graphics and molecular modeling)
 
-### User interface
+### User Interface
 As MolView 3 will also have a redesigned user interface. The main reason for this
 is scalability. The current design is not bad at all but it does not provide much
 extra space for new tools. The new design will be focused on solving this problem.
@@ -65,9 +78,9 @@ The next chapter contains information about which elements and layouts will be u
 The [Material Design] guidelines are to be used as inspiration for the user interface
 design. There are however a few MolView specific design rules:
 
-1. **Animations:** where Material Design focuses on animations to make the user interface
-    more understandable, MolView focuses on responsiveness and usability as the
-    MolView 3 user interface will be designed for frequent usage. Therefore
+1. **Animations:** while Material Design focuses on animations to make the user
+    interface more understandable, MolView focuses on responsiveness and usability
+    as the MolView 3 user interface will be designed for frequent usage. Therefore
     animations will be reduced to a minimal or even left out in MolView as they
     slow down the user experience.
 2. **Color:** the design of MolView has evolved from a very dark
@@ -99,54 +112,120 @@ design. There are however a few MolView specific design rules:
     with a strongly deviating hue.
 
 ## User Interface design
-This chapter contains information about the elements and layouts used in the
-user interface design.
+This chapter contains information about the elements and layouts which are used
+in the MolView 3 user interface design.
 
-### Wireframes
+- **Control panel:** provides access to all tools.
+    - **Main-menu:** intended for all primary data sharing features including
+        loading, saving, exporting, embedding and presenting data.
+    - **Quick access toolbar:** intended for quick access to core features including
+        - **Undo/redo tools:** all significant changes to the view data are recorded
+            and you navigate trough these changes using the undo and redo tool
+            (layout changes are not recored, instead the right views are
+            automatically opened when navigating back to different view data)
+        - **Search tool:** provides access to a separate search page
+    - **Ribbon:** tabbar containing tabs which provide access to a tool panel.
+        - **Start tab:** the first tab is called the *Start* tab. This tab contains
+            all tools you need to find your way around in MolView. The start tab
+            includes tools to manage and launch add-ons, edit your local settings
+            and view interactive add-on documentation.
+        - **Child-tab:** tabs can be connected to other tabs as child-tabs.
+            Child-tabs are hidden by default but can be accessed using built-in
+            buttons in the parent tab. Child-tabs have a different design than
+            parent tabs.
+        - **Tab context:** tabs defined by add-ons are only displayed when the
+            defined context is active. While it is possible to bind tabs to the
+            global context, most tabs are only useful for certain views. The sketch
+            tab for example, is only useful when a small molecule is currently loaded.
+        - **Tool panel groups:** widgets inside tool panels are organized using
+            groups. Each group should have its own label and groups a specific
+            category of tools.
+    - **Notification bar:** main bar for all notifications. Notifications will
+        generally be displayed using small pop-up messages. The notification
+        bar can additionally contain permanent notifiers like an icon that
+        indicates if your work has been saved to the cloud.
+- **Search page:** this page covers the entire application with a search interface.
+    You can only access this page using the search tool in the quick access toolbar.
+    - **Return button:** button to return to the main application view. This
+        button has a fixed position in the top-left corner of the screen.
+    - **Primary text input:** input field for search queries. This element is displayed
+        next to the return button and has a fixed position. As you enter your query,
+        a list of possible records from various databases is displayed below this
+        text entry (this list has a static position) If the text input is empty,
+        a list of recent queries is displayed below the text input.
+    - **Cards:** all other information in the search page is displayed using [cards].
+        - **Dataset card:**
+        - **Advanced search card:**
+        - **Record preview card:**
+        - **Record detail card:**
+        - **Data collection card:**
 
-### Control panel
-
-#### Main-menu
-The main-menu is intended for all actions which concerns something else than
-just what you are doing inside MolView. Therefore the main-menu will contain
-all file actions like saving and loading data in the Cloud (like Google Drive
-and Dropbox) or on your local machine. It will likely contain the tools for
-embedding views (which is a core element)
-
-#### Quick access toolbar
-#### Ribbon
-##### Sub tabs
-##### Context tabs
-##### Start tab
-#### Tab page
-##### Tab page groups
-##### Tab page widgets
-
-### Search panel
+### Dialogs
+### Notifications
+### Guided tour
 
 ### View container
 #### View components
-#### View compositions
-#### View event handling
+##### Layout composition
+##### Event handling
+#### Layout assembly
+#### Small screens
 
-### Dialogs
-
-### Toasts
-
-### Guided tour
-
-## New technologies
-### Shadow DOM
+## Core features
 ### CSS normalization
 ### Event normalization
 ### ES6 and Traceur
 ### Web manifest
-### Go language
+### Localization
+### Data storage
+### Pseudo users
+#### Playback user interaction
+#### Team collaboration
+### Client-side storage
+### Data hub
 
-## SCM and git
-A number of things with respect to SCM and git will change in MolView 3. These changes
-include the way the project is managed, how it is divided into repositories and
-how these repositories are structured.
+### Analytics
+Google Analytics will be replaced with [Piwik].
+
+### Browser navigation
+The native browser navigation can be used to navigate between different data entries
+and to show and hide dialogs (which is particularly useful on small devices with
+a built in return button such as Android devices) Dialogs have a unique ID which
+is contained in the URL as a fragment identifier.
+
+### Sharing information
+You can share information by providing an identifier in the URL.
+There are two kinds of identifiers:
+1. Database index for a certain data record
+2. File ID of a cloud hosted JMV file (JSON MolView data)
+
+## Infrastructure
+### Piwik
+### CloudFlare
+### Object storage
+#### Updating data
+#### Versioning
+### API server
+#### Dokku
+#### Deployment
+#### Versioning
+#### Depreciation
+#### Caching
+### Application domain
+
+### JSDoc
+The [JSDoc3 Bootstrap] template for [JSDoc] will be used to publish documentation,
+which is formatted using the JSDoc3 format, on `docs.molview.org`.
+
+## Add-on API
+### API adapters
+### Add-on nesting
+### Dependencies
+### Distribution
+### Data repositories
+
+## Project management
+This chapter describes the project management changes under MolView 3.
 
 ### Version numbering
 Until now, the MolView versioning system has not been well defined. Versions
@@ -193,9 +272,9 @@ described below unless they already have a specific themselves like MolPad has.
 1. **MolView Add-on:** `mva-*` repositories containing an add-on (unique set of
     features which extends the functionality of the UI or improves the UX) and
     associated services (like API server plugins)
-2. **MolView Data:** `mvd-*` repositories containing tools and coding in order
-    to manage and make available data which is used in MolView and stored on
-    the MolView static resources server.
+2. **MolView Data:** `mvd-*` repositories containing the tools and code that are
+    required to manage and make available a specific dataset which is used in
+    MolView and stored on the MolView static resources server.
 3. **MolView Library:** `mvl-*` repositories containing independent functions,
     components (like an HTML5 canvas widget) or services (like an API server plugin)
     which can be re-used in other add-ons.
@@ -259,50 +338,26 @@ less strict rules as long as they meet the deployment requirements.
         3. Merge the `release` branch into the `beta` branch and the `dev` branch.
         4. Release `vX.X.X` version (increment patch level)
 
-## Add-ons
-### API wrappers
-### Nested Add-ons
-### Dependencies
-### Distribution
+## Continuous Integration
+### Gulp
+### Travis-CI
 
-## Backend
-### Piwik
-### Dokku
-### CloudFlare
-### Object storage
-#### Migrations
-#### API compatibility
-### API server
-#### Deployment
-#### Versioning
-#### Depreciation
-#### Caching
-### Web application endpoints
-### JSDoc
-The [JSDoc3 Bootstrap] template for [JSDoc] will be used to publish documentation
-which is formatted according to the JSDoc3 definition on `docs.molview.org`
-
-## Legal policy
+## Code style guide
+- JavaScript
+- SCSS
+- Go
 
 ## Official domains
+This chapter contains a summary of all official domains that will be used to publish
+MolView 3.
 
-- `piwik.molview.org` Piwik server
-- `static.molview.org` Object storage
+- `piwik.molview.org` Piwik server for usage analytics
+- `static.molview.org` Object storage with S3 compatible API
 - `api.molview.org` API server (contains all supported API versions)
 - `app.molview.org` Endpoint for the release core
 - `beta.molview.org` Endpoint for the beta core
 - `docs.molview.org` All (auto-generated) documentation
-- `blog.molview.org` The official MolView blog
-- `www.molview.org` The MolView frontpage
+- `blog.molview.org` Official MolView blog
+- `www.molview.org` MolView homepage
 - `molview.org` redirected to `www.molview.org`
 - `molview.com` redirected to `www.molview.org`
-
-[KISS principle]: http://en.wikipedia.org/wiki/KISS_principle
-[reaction dynamics]: http://goldbook.iupac.org/R05170.html
-[molecular graphics]: http://goldbook.iupac.org/MT06970.html
-[molecular modeling]: http://goldbook.iupac.org/MT06971.html
-[computational chemistry]: http://goldbook.iupac.org/CT06952.html
-[material design]: http://www.google.com/design/spec/material-design/introduction.html#introduction-goals
-[semantic versioning]: http://semver.org/
-[jsdoc]: http://usejsdoc.org/
-[jsdoc3 bootstrap]: https://github.com/alivedise/jsdoc3-bootstrap

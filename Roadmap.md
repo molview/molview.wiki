@@ -68,7 +68,6 @@ Below is a list containing ideas for new MolView features which require more
 research and have less priority. They would make MolView much more awesome though.
 
 - [[Reaction dynamics|Reaction-dynamics]] platform
-- Collaborative dictionary of translated names for PubChem records
 - Protein-ligand complexes 2D depiction like in [PoseView](http://poseview.zbh.uni-hamburg.de)
 - Volumetric and mesh rendering of electron density maps
 - Protein isosurface calculation and rendering
@@ -77,6 +76,10 @@ research and have less priority. They would make MolView much more awesome thoug
 - H-bonds and SS-bonds in 3D view for proteins
 - Extensive spectra analysis tools
 - Server-side thumbnail rendering
+- Open dictionary of translated names for PubChem records
+- Open MolView Lectures database
+- Range search and permanently saving searches
+- Google Drive Realtime implementation
 
 Interesting datasets and databases
 ----------------------------------
@@ -89,11 +92,11 @@ implented in MolView.
 - [ChemTube3D](http://www.chemtube3d.com/): collection of chemical simulations for educational purposes
 - [ChemSpider](http://www.chemspider.com/): huge compound database with CIF and spectra data
 - [Wikipathways](http://www.wikipathways.org/): open collection of biological pathways
-- [ConSurfDB](v): evolutionary conservation profiles of PDB entries
+- [ConSurfDB](http://bental.tau.ac.il/new_ConSurfDB/): evolutionary conservation profiles of PDB entries
 
-Interesting new libraries and technologies
-------------------------------------------
-Below is a list of interesting projects which should be implemented in MolView.
+Interesting libraries and technologies
+--------------------------------------
+Below is a list of interesting stuff which could be implemented in MolView.
 
 - [[Emscripten|Emscripten-applications]]: LLVM-to-JavaScript compiler
 - [Native Client](https://developer.chrome.com/native-client): runs C/C++ in browsers
