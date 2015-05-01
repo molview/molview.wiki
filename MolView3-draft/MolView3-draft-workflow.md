@@ -33,27 +33,28 @@ tracker. A recap of it's most important features:
    up-to-date without extra work.
 
 ## Repositories
-The MolView 3 core is stored in the `molview/molview` repository. All repository
-specific documentation will be stored in the `*.wiki` repository provided by
-GitHub (like `molview/molview.wiki`) However, documentation should be written
-alongside the associated code as much as possible, so that it is also useful for
-developers who dig trough the code. This in-line documentation will be published
-on `docs.molview.org` using an HTML documentation generation program.
-The official MolView Blog is based on Jekyll and stored in `molview/molview-blog`.
+In order to keep all repositories well organized there are four main types of
+repositories. These repositories should follow the naming conventions described
+below unless they already have a specific name like MolPad.
 
-In order to keep all remaining repositories well organized I distinguish three
-types of repositories. These repositories should follow the naming conventions
-described below unless they already have a specific themselves like MolPad has.
-
-1. **MolView Add-on:** `mva-*` repositories containing an add-on (unique set of
+1. **MolView Core Element:** `molview-*` used for core elements like the docs
+    generator or the web-services integration. The application core itself is
+    stored in the `molview` repository.
+2. **MolView Add-on:** `mva-*` repositories containing an add-on (unique set of
     features which extends the functionality of the UI or improves the UX) and
     associated services (like API server plugins)
-2. **MolView Data:** `mvd-*` repositories containing the tools and code that are
+3. **MolView Data:** `mvd-*` repositories containing the tools and code that are
     required to manage and make available a specific dataset which is used in
     MolView and stored on the MolView static resources server.
-3. **MolView Library:** `mvl-*` repositories containing independent functions,
+4. **MolView Library:** `mvl-*` repositories containing independent functions,
     components (like an HTML5 canvas widget) or services (like an API server plugin)
-    which can be re-used in other add-ons.
+    which can be re-used by other add-ons.
+
+All repository specific documentation should be stored in the `*.wiki` repository
+provided by GitHub (like `molview/molview.wiki`) However, documentation should be
+written alongside the associated code as much as possible so that it is also
+useful for developers who dig trough the code. This in-line documentation will
+be published on `docs.molview.org` using HTML.
 
 ## Branches
 All official repositories should contain these three branches:
