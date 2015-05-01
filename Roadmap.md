@@ -103,6 +103,7 @@ Below is a list of interesting stuff which could be implemented in MolView.
 - [Lodash](https://lodash.com/): powerful utilities for better code
 - [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
 - [PV](http://github.com/biasmv/pv): beautiful 3D protein viewer
+- [Molecule Shapes](https://github.com/phetsims/molecule-shapes): interactive PhET simulation of lone-pairs
 - [SpecTackle](https://bitbucket.org/sbeisken/specktackle/wiki/Home): charts for spectroscopy in life sciences
 - [Presentation API](http://w3c.github.io/presentation-api/): present content on external displays
 - [Web Manifest](https://w3c.github.io/manifest/): JSON manifest for web applications
