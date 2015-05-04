@@ -102,7 +102,8 @@ Below is a list of interesting stuff which could be implemented in MolView.
 - [JavaScript++](http://www.jspplang.org/): C++ like language which can be transcompiled into JavaScript
 - [Lodash](https://lodash.com/): powerful utilities for better code
 - [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
-- [PV](http://github.com/biasmv/pv): beautiful 3D protein viewer
+- [PV](http://github.com/biasmv/pv): beautiful protein viewer
+- [NGL](https://github.com/arose/ngl): gorgeous protein viewer
 - [Molecule Shapes](https://github.com/phetsims/molecule-shapes): interactive PhET simulation of lone-pairs
 - [SpecTackle](https://bitbucket.org/sbeisken/specktackle/wiki/Home): charts for spectroscopy in life sciences
 - [Presentation API](http://w3c.github.io/presentation-api/): present content on external displays
