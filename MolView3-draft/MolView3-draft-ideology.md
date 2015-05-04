@@ -33,14 +33,14 @@ Thus MolView has three main fields of interest:
 3. [Computational chemistry]: enable the user to use computational chemistry without
     having to face its complexity (mainly trough molecular graphics and molecular modeling)
 
-## User Interface
+## Design
 As MolView 3 will also have a redesigned user interface. The main reason for this
 is scalability. The current design is not bad at all but it does not provide much
 extra space for new tools. The new design will be focused on solving this problem.
 The [[User Interface|MolView3-draft-user-interface]] chapter contains information
 about which elements and layouts will be used. The [Material Design] guidelines
-are to be used as inspiration for the user interface design. There are however
-a few MolView specific design rules:
+are to be used as inspiration for the user interface design. MolView adds a few
+other design rules:
 
 1. **Animations:** while Material Design focuses on animations to make the user
     interface more understandable, MolView focuses on responsiveness and usability
@@ -50,10 +50,10 @@ a few MolView specific design rules:
 2. **Color:** the design of MolView has evolved from a very dark
     design over a year ago to a much lighter design right now. This trend will
     be continued in MolView 3. While shades of white will be used for background
-    colors and shades of black for foreground colors, bright colors like red,
-    green, blue, yellow and orange will be added to apply meaning to the user
-    interface. Therefore there will be no primary color in the user interface
-    like orange in older versions of MolView.
+    colors and shades of black for foreground colors, bright colors like red for
+    danger, yellow for warnings, green for success and blue for links should only
+    be used to apply meaning to the user interface. Therefore there will be no
+    primary color in the user interface like orange in older versions of MolView.
 3. **Transparency:** MolView 3 will only use transparency for one purpose:
     uniting different superposed user interface components so that the user
     does not get the feeling of leaving one part of the application for another.
