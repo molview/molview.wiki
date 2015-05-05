@@ -18,4 +18,4 @@ Table of Contents
 7. [[Continuous Integration|MolView3-draft-CI]]
 8. [[Workflow|MolView3-draft-workflow]]
 9. [[Style guide|MolView3-draft-style-guide]]
-10. [[Setup guide|MolView3-draft-setup-guide]]
+10. [[Installation|MolView3-draft-installation]]
