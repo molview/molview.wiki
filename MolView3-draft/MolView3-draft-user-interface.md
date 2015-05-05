@@ -2,6 +2,7 @@
 [card]: http://www.google.com/design/spec/components/cards.html
 [list]: http://www.google.com/design/spec/components/lists.html
 [grid list]: http://www.google.com/design/spec/components/grid-lists.html
+[data table]: http://www.google.com/design/spec/components/data-tables.html
 [whiteframe]: http://www.google.com/design/spec/layout/structure.html#structure-whiteframes
 
 # User Interface
@@ -12,16 +13,15 @@ in the MolView 3 user interface.
 The control panel provides access to all tools and is shown at the top of the
 page. The control panel contains a number of elements:
 
-- **Main-menu:** drawer/dropdown menu for all primary data sharing features
+- **Main-menu:** drawer menu for all primary data sharing features
     including loading, saving, exporting, embedding and presenting data
-- **Quick access toolbar:** toolbar for quick access to certain core features
-    - **Undo/redo tools:** all significant changes to the view data are recorded.
-        You can navigate trough these changes using the undo and redo tools
+- **Quick access tray:** button strip for quick access to primary core features
+    - **Search:** provides access to the [search layer](#search-layer)
+    - **Undo/redo:** all significant changes to the view data are recorded.
+        You can navigate trough these changes using the undo and redo buttons
         (layout changes are not recored, instead the right views are
         automatically opened when navigating back to different view data)
-    - **Search tool:** provides access to the [search layer](#search-layer)
 - **Ribbon:** bar containing [tool tabs](#tool-tabs)
-- **Notification bar:** bar for all notification tools
 
 ## Tool tabs
 Tool tabs are [tabs] containing a specific set of tools.
@@ -49,35 +49,42 @@ The primary search component is the search box. The search box is always
 displayed in the top-left corner of the screen and contains four main elements:
 
 1. **Return button:** button to return to the main application view
-2. **Primary text input:** input field for [search queries](#search-queries)
-3. **Autocomplete list:** list of suggestions for the search query
-4. **Mini toolbar:** toolbar for accessing search tools like
-    sorting search results and saving search queries
+2. **Search domain button:** button to edit the current search domain
+3. **Search input:** input field for [search queries](#search-queries)
+4. **Autocomplete list:** list of suggestions for the search query
+5. **Tool tray:** button strip for accessing search tools
+    - **Clear search input:** utility tool for quickly erasing the search keywords
+        (you have to click it twice to erase the dataset directives)
+    - **Sorting options:** modify how search results are sorted and displayed
+        (table/grid, pagination/infinite scroll, quick details)
+    - **Archive search query:** save the current search query (and search results)
+        to the search archive. The search archive is saved in your browser and
+        can be synced with all files you edit in MolView
 
-Based on the search query entered in the primary text input a number of other
+Based on the search query entered in the search input a number of other
 components is displayed. All basic components are described below.
 
-### Dataset card
+### Search domains card
 
-| **Purpose** | Tell user about the presence of the dataset, provide basic tools
+| **Purpose** | Show list of search domains (categories and datasets)
 |------------:|:----------------------------------------------------------------
-| **Layout**  | Logo/name, single line description, search/details button
-| **Shown**   | When the primary text input is empty
+| **Layout**  | Title, [list]
+| **Shown**   | When the search domain is unspecified
 | **Where**   | Below the search box
-| **Style**   | [Card], [whiteframe], dataset specific color palette
-| **Sizes**   | Small, portrait
+| **Style**   | [Card], [whiteframe],
+| **Sizes**   | Medium, portrait
 
-### Dataset details card
+### Search methods card
 
-| **Purpose** | Introduce user to the dataset, provide advanced search tools
+| **Purpose** | Show list of search methods for the specified search domain
 |------------:|:----------------------------------------------------------------
-| **Layout**  | Logo/name, extensive description, external links, search options
-| **Shown**   | When the dataset card details button is clicked
+| **Layout**  | Title, logo, description, links, [list]
+| **Shown**   | When the search method is unspecified
 | **Where**   | Below the search box
-| **Style**   | [Card], [whiteframe]
-| **Sizes**   | Large, portrait
+| **Style**   | [Card], [whiteframe],
+| **Sizes**   | Medium, portrait
 
-### Complex search block
+### Complex search sheet
 
 | **Purpose** | Provide generic interface for complex dataset search queries
 |------------:|:----------------------------------------------------------------
@@ -89,13 +96,13 @@ components is displayed. All basic components are described below.
 
 ### Record preview tile
 
-| **Purpose** | Preview data record using minimal uniquely identifiable content
+| **Purpose** | Preview records using minimal uniquely identifiable content
 |------------:|:----------------------------------------------------------------
-| **Layout**  | Thumbnail, title (uniquely identifiable), record ID, view/details button
+| **Layout**  | Headline (uniquely identifiable), record ID, body, view/details button
 | **Shown**   | When a search query is executed and a list of records is found
-| **Where**   | In a  [grid list] below the search box
-| **Style**   | [Whiteframe] with extra small border radius
-| **Sizes**   | Small, square (landscape for datasets without thumbnails)
+| **Where**   | In a [grid list] below the search box
+| **Style**   | [Whiteframe], centered title
+| **Sizes**   | Small, portrait (thumbnail oriented) or landscape (summary oriented)
 
 ### Record suggestion card
 
@@ -107,21 +114,72 @@ components is displayed. All basic components are described below.
 | **Style**   | [Card], [whiteframe]
 | **Sizes**   | Medium, landscape
 
+### Record table
+
+| **Purpose** | Show specific information from a lot of records
+|------------:|:----------------------------------------------------------------
+| **Layout**  | Record ID, title (uniquely identifiable), selected data columns
+| **Shown**   | When a search query is executed and a list of records is found
+| **Where**   | Below the search box
+| **Style**   | [Data table], horizontal row borders
+| **Sizes**   | Large, portrait
+
 ### Record detail card
 
-| **Purpose** | Display homogeneous information fragment from a data record
+| **Purpose** | Display homogeneous information fragment of a data record
 |------------:|:----------------------------------------------------------------
-| **Layout**  | Detail title, homogeneous (simpified) piece of content, expand button
-| **Shown**   | When the record preview/suggestion details button is clicked
+| **Layout**  | Detail title, homogeneous (simplified) piece of content, expand button
+| **Shown**   | When record details are requested
 | **Where**   | Below the search box together with other record detail cards
-| **Style**   | [Card], [whiteframe] with extra small border radius
+| **Style**   | [Card], [whiteframe]
 | **Sizes**   | Medium, portrait
 
+### Record sorting box
+
+| **Purpose** | Provide quick interface for sorting collections of records
+|------------:|:----------------------------------------------------------------
+| **Layout**  | Title, columns containing sort options, close button
+| **Shown**   | When the sort tool is activated
+| **Where**   | Below the search box, above the record collection
+| **Style**   | [Whiteframe]
+| **Sizes**   | Medium, landscape
+
 ## Search queries
+Search queries consist of three parts.
+
+1. **Search domain:** dataset which will be searched.
+    - Name of a database or dataset: *RCSB*, *PubChem compounds*
+    - Search category: *proteins*, *compounds*
+    - All data: search trough all datasets at once
+2. **Search method:** the function which is used to search the data inside the
+    domain, full text search is the default search method
+3. **Search parameters:** input values required for the specified search method,
+    search methods containing multiple parameters usually edited using a
+    [complex search sheet](#complex-search-sheet).
+
+**Search query syntax:** `.$domain.$method: $defaultValue $key=$value`
+
+**Examples**
+- **Search for benzene in all datasets:** `.all.fulltext: q=benzene` or `benzene`
+- **Super structure search:** `.pubchem-compounds.super-structure: cid=241`
+- **Launch RCSB advanced search:** `.rcsb.advanced:`
 
 # Dialogs
+Dialogs should only be used when strictly necessary to keep the user interface
+intuitive and attract the users attention.
+
+**Use dialogs:**
+- Unavoidable choices
+- Steps in a complex procedure
+- User preferences and explicit settings
+- For a big control widget such as the table of elements
+
+**Do not use dialogs:**
+- Advanced tools (use sub-tabs when possible)
+- To display read-only information (avoid read-only information altogether)
+
 # Notifications
-# Guided tour
+# Interactive manual
 
 # View container
 ## View components
