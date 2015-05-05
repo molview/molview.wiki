@@ -1,6 +1,7 @@
 [tabs]: http://www.google.com/design/spec/components/tabs.html
 [card]: http://www.google.com/design/spec/components/cards.html
 [list]: http://www.google.com/design/spec/components/lists.html
+[toasts]: http://www.google.com/design/spec/components/snackbars-toasts.html
 [grid list]: http://www.google.com/design/spec/components/grid-lists.html
 [data table]: http://www.google.com/design/spec/components/data-tables.html
 [whiteframe]: http://www.google.com/design/spec/layout/structure.html#structure-whiteframes
@@ -179,6 +180,20 @@ intuitive and attract the users attention.
 - To display read-only information (avoid read-only information altogether)
 
 # Notifications
+MolView 3 displays notifications using [toasts]. Toasts are displayed in the
+bottom right corner of the screen so that they are in the way of other content
+as little as possible. Choices which can be avoided can also be displayed using
+this notification system. There are four kinds of notifications:
+
+1. **Progress:** (key color green) progress of a process (and a progress bar)
+2. **Information:** (key color blue) information (and a related action)
+3. **Warning:** (key color yellow) non-critical malfunctions
+4. **Error:** (key color red) critical malfunctions
+
+Notifications all share the same background color and a thick bottom border
+colored with their key color. This border is used as a progress bar for progress
+notifications. Notifications do not use icons.
+
 # Interactive manual
 
 # View container
