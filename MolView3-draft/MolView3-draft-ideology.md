@@ -40,7 +40,7 @@ extra space for new tools. The new design will be focused on solving this proble
 The [[User Interface|MolView3-draft-user-interface]] chapter contains information
 about which elements and layouts will be used. The [Material Design] guidelines
 are to be used as inspiration for the user interface design. MolView adds a few
-other design rules:
+other design and user experience rules:
 
 1. **Animations:** while Material Design focuses on animations to make the user
     interface more understandable, MolView focuses on responsiveness and usability
@@ -74,3 +74,8 @@ other design rules:
     separation between user interface elements. A shadow should have a slightly
     different hue than the surrounding colors while a border should be colored
     with a strongly deviating hue.
+6. **Touch gestures:** while touch gestures are certainly useful, they should only
+    be used when their presence is obvious like for rotating a 3D model. This way
+    the gap between touch devices and non-touch devices is smaller. It will also
+    force the design to contain clear buttons for all actions. MolView aims to
+    use the same user interface design principles across all devices.
