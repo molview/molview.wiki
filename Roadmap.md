@@ -109,4 +109,5 @@ Below is a list of interesting stuff which could be implemented in MolView.
 - [Presentation API](http://w3c.github.io/presentation-api/): present content on external displays
 - [Web Manifest](https://w3c.github.io/manifest/): JSON manifest for web applications
 - [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API): client-side SQL database
+- [Electron](http://electron.atom.io/): build cross platform desktop apps with web technologies
 - [CrossWalk](https://crosswalk-project.org/): Open-Source solution for distributing MolView as Android app
