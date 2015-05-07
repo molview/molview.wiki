@@ -166,6 +166,10 @@ Search queries consist of three parts.
 - **Launch RCSB advanced search:** `.rcsb.advanced:`
 
 # Dialogs
+Each dialog has a unique ID (snail case name) Dialog titles use big typography.
+Dialog action buttons are displayed at the bottom right corner and are the only
+way to close a dialog. Dialogs must always have some padding to distinguish them
+from external pages on small screens.
 Dialogs should only be used when strictly necessary to keep the user interface
 intuitive and attract the users attention.
 
@@ -185,16 +189,49 @@ bottom right corner of the screen so that they are in the way of other content
 as little as possible. Choices which can be avoided can also be displayed using
 this notification system. There are four kinds of notifications:
 
-1. **Progress:** (key color green) progress of a process (and a progress bar)
+1. **Progress:** (key color green) progress of a process (using a progress bar)
 2. **Information:** (key color blue) information (and a related action)
 3. **Warning:** (key color yellow) non-critical malfunctions
 4. **Error:** (key color red) critical malfunctions
 
-Notifications all share the same background color and a thick bottom border
-colored with their key color. This border is used as a progress bar for progress
-notifications. Notifications do not use icons.
+Notifications have a dark background color. Notifications do not use icons.
+The notification key color is used for foreground elements such as text, buttons,
+a progress bar or a spinner.
 
-# Interactive manual
+# Guide
+In order to get new users started, MolView 3 has a fully integrated guide which
+acts as a manual and a tutorial at the same time. The guide aims at demonstrating
+features by providing a step-by-step explanation of how to use them and the ability
+to execute those steps while reading the guide. In the future the guide may be used
+for other purposes than explaining the user interface itself. The guide should not
+be used to explain extensive background information.
+
+The guide is divided into small sections which are organized using chapters.
+Chapters can be nested if necessary. The guide contains an introduction chapter
+by default. Add-ons can add their own chapter to introduce their features to the
+user. Each chapter has a unique ID (snail case name) and an ordered list of
+sections and sub chapters.
+
+
+## Layout
+When opened, the guide is displayed as a pop-up at the bottom left corner of the
+screen. It displays one section at a time. You can navigate between sections using
+a next and previous buttons. The header of the section contains the section title
+and the section path. You can click the chapters in the section path to go to the
+chapter index or you can click the home button to go to the guide main index.
+
+## Manual sections
+1. **Title:** section title, displayed in the section header, must be unique in
+    the parent chapter
+2. **Goal description:** a couple of lines describing what you are about to learn
+    in this section and why that is important
+3. **Steps list:** each step describes an action which is required to achieve
+    the section goal, on small screens only one step is shown at a time
+    - **Explanation:** a small block of text describing what has to be done to
+        complete the step and what the expected result is
+    - **Action:** a number of parameters describing the required interaction with
+        the user interface to detect when the user has executed this step, this
+        will also be used to highlight the target element
 
 # View container
 ## View components
