@@ -2,6 +2,7 @@
 [reaction dynamics]: http://goldbook.iupac.org/R05170.html
 [molecular graphics]: http://goldbook.iupac.org/MT06970.html
 [molecular modeling]: http://goldbook.iupac.org/MT06971.html
+[molecular spectra]: http://goldbook.iupac.org/M03999.html
 [computational chemistry]: http://goldbook.iupac.org/CT06952.html
 [material design]: http://www.google.com/design/spec/material-design/
 
@@ -15,16 +16,18 @@ develop their own add-ons. Just like the [KISS principle], MolView 3 is pointed
 at avoiding unnecessary confusion or complexity.
 
 ## Purpose
-I believe that in order to rethink the architecture we first have to redefine the
+I believe that in order to rethink the architecture I first have to redefine the
 purpose of MolView. Moreover because this has never really been defined properly.
 
-I'd like to think of MolView as a program for non-experts to view data from
-experts. MolView is intended for, as its name suggests, viewing (and not reading)
-stuff related to molecules. In MolView 2.x you can also construct molecules by
-drawing a structural formula, this is called drug design. Future versions
-of MolView might also contain tools to model and display [reaction dynamics].
-To bring all these features to the user, MolView also requires a bit of [computational
-chemistry]. I expect that this subject will be of more importance in the future.
+I'd like to think of MolView as a program for everyone to explore data from
+experts. It's totally up to you how to use it. I want to bring chemistry and
+biology to life by displaying serious data in a very user friendly way.
+MolView is intended for, as its name suggests, viewing (and not reading) data
+related to molecules. In MolView 2.x you can also construct molecules yourself
+by drawing the structural formula (drug design) Future versions of MolView might
+also contain tools to model and display [reaction dynamics]. To bring all these
+features to the user MolView requires a bit of [computational chemistry].
+I expect that this subject will be of more importance in the future.
 
 Thus MolView has three main fields of interest:
 
@@ -32,6 +35,10 @@ Thus MolView has three main fields of interest:
 2. [Molecular modeling]: enable the user to perform complex molecular modeling easily
 3. [Computational chemistry]: enable the user to use computational chemistry without
     having to face its complexity (mainly trough molecular graphics and molecular modeling)
+
+This does not mean that MolView is strictly limited to these fields although they
+are the primary focus. MolView 2.x for example also contains a tool for viewing
+[molecular spectra], a very valuable feature I'd really like to retain in MolView 3.
 
 ## Design
 As MolView 3 will also have a redesigned user interface. The main reason for this
