@@ -1,8 +1,8 @@
-Welcome to the MolView wiki!
-============================
-This is the MolView wiki. This wiki contains detailled information about the
-MolView project, its architecture and how it might develop in the future. The
-GitHub issue tracker is used to keep track of bugs and new features.
+Welcome to the MolView Documentation!
+=====================================
+This is the MolView documentation. This documentation contains detailed information
+about the MolView project, its architecture and how it might develop in the future.
+The GitHub issue tracker is used to keep track of bugs and new features.
 
 What is MolView?
 ----------------
