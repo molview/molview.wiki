@@ -204,15 +204,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.979899"
-     inkscape:cx="351.01297"
+     inkscape:cx="352.02312"
      inkscape:cy="-18.543918"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="true"
      inkscape:window-width="1920"
-     inkscape:window-height="1025"
-     inkscape:window-x="-2"
-     inkscape:window-y="32"
+     inkscape:window-height="1020"
+     inkscape:window-x="0"
+     inkscape:window-y="37"
      inkscape:window-maximized="1">
     <inkscape:grid
        type="xygrid"
@@ -230,7 +230,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -291,95 +291,5 @@
        width="48"
        id="rect4612"
        style="color:#000000;fill:none;stroke:none;stroke-width:7;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate" />
-    <g
-       id="g3804"
-       transform="matrix(2.5,0,0,2.5,97.5,-1608.5433)">
-      <path
-         id="path3958"
-         sodipodi:type="star"
-         style="fill:none;stroke:#000000;stroke-width:1.23712122;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
-         sodipodi:sides="3"
-         sodipodi:cx="8"
-         sodipodi:cy="8"
-         sodipodi:r1="5"
-         sodipodi:r2="2.5"
-         sodipodi:arg1="-1.5707963"
-         sodipodi:arg2="-0.52359878"
-         inkscape:flatsided="true"
-         inkscape:rounded="0"
-         inkscape:randomized="0"
-         d="m 8.0000001,3 4.3301269,7.5 -8.6602541,0 z"
-         transform="matrix(2.4248853,0,0,2.4248853,-30.399082,1023.401)"
-         inkscape:transform-center-y="-1.4812119" />
-      <path
-         transform="matrix(2.5714286,0,0,3.5999999,-32.857143,1017.7622)"
-         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
-         sodipodi:ry="2.5"
-         sodipodi:rx="3.5"
-         sodipodi:cy="3.5"
-         sodipodi:cx="8.5"
-         id="path3842"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none"
-         sodipodi:type="arc" />
-      <path
-         transform="matrix(2.5714286,0,0,3.5999999,-21.857143,1036.7622)"
-         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
-         sodipodi:ry="2.5"
-         sodipodi:rx="3.5"
-         sodipodi:cy="3.5"
-         sodipodi:cx="8.5"
-         id="path3842-7"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none"
-         sodipodi:type="arc" />
-      <path
-         transform="matrix(2.5714286,0,0,3.5999999,-43.857143,1036.7622)"
-         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
-         sodipodi:ry="2.5"
-         sodipodi:rx="3.5"
-         sodipodi:cy="3.5"
-         sodipodi:cx="8.5"
-         id="path3842-2"
-         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none"
-         sodipodi:type="arc" />
-      <path
-         transform="matrix(2.5714286,0,0,3.6000002,-21.857143,1036.7622)"
-         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
-         sodipodi:ry="2.5"
-         sodipodi:rx="3.5"
-         sodipodi:cy="3.5"
-         sodipodi:cx="8.5"
-         id="path3842-6-7-9"
-         style="fill:url(#radialGradient3814);fill-opacity:1;fill-rule:evenodd;stroke:none"
-         sodipodi:type="arc" />
-      <rect
-         style="color:#000000;fill:none;stroke:none;stroke-width:7;marker:none;visibility:visible;display:inline;overflow:visible;enable-background:accumulate"
-         id="rect4612-8"
-         width="48"
-         height="48"
-         x="-35"
-         y="1014.3622"
-         rx="0"
-         ry="0" />
-      <path
-         transform="matrix(2.5714286,0,0,3.6000002,-43.857143,1036.7622)"
-         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
-         sodipodi:ry="2.5"
-         sodipodi:rx="3.5"
-         sodipodi:cy="3.5"
-         sodipodi:cx="8.5"
-         id="path3842-6-7-9-9"
-         style="fill:url(#radialGradient3816);fill-opacity:1;fill-rule:evenodd;stroke:none"
-         sodipodi:type="arc" />
-      <path
-         transform="matrix(2.5714286,0,0,3.6000002,-32.857143,1017.7622)"
-         d="M 12,3.5 C 12,4.8807119 10.432997,6 8.5,6 6.5670034,6 5,4.8807119 5,3.5 5,2.1192881 6.5670034,1 8.5,1 10.432997,1 12,2.1192881 12,3.5 z"
-         sodipodi:ry="2.5"
-         sodipodi:rx="3.5"
-         sodipodi:cy="3.5"
-         sodipodi:cx="8.5"
-         id="path3842-6-7-9-4"
-         style="fill:url(#radialGradient3818);fill-opacity:1;fill-rule:evenodd;stroke:none"
-         sodipodi:type="arc" />
-    </g>
   </g>
 </svg>
