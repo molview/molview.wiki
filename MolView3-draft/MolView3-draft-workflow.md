@@ -50,21 +50,11 @@ below unless they already have a specific name like MolPad.
     components (like an HTML5 canvas widget) or services (like an API server plugin)
     which can be re-used by other add-ons.
 
-All repository specific documentation should be stored in the `*.wiki` repository
-provided by GitHub (like `molview/molview.wiki`) However, documentation should be
-written alongside the associated code as much as possible so that it is also
-useful for developers who dig trough the code. This in-line documentation will
-be published on `docs.molview.org` using HTML.
-
 ## Branches
 All official repositories should contain these three branches:
-- `dev` Branch for active development and the default branch.
-- `beta` Branch for beta testing and published on `beta.molview.org`
-- `release` Branch for stable releases and published on `molview.org`
-
-Optionally, a `gh-pages` branch can be used to publish generated documentation.
-Generated documentation should always be generated from the `release` branch.
-Documentation can optionally be stored in a GitHub wiki.
+- `dev` Branch for development of new features
+- `beta` Branch for beta testing and source for `beta.app.molview.org`
+- `release` Branch for stable releases and source for `app.molview.org`
 
 ## Release cycle
 This chapter covers the release cycle workflow for the MolView project,
