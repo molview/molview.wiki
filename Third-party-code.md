@@ -1,13 +1,6 @@
 Third-party code
 ================
 This document contains information about third-party code used to create MolView.
-Apart from the JavaScript and PHP libraries listed below a number of programs are
-used to build MolView including:
-
-- [Grunt](http://gruntjs.com/)
-- [Bower](http://bower.io/)
-- [ImageMagick](http://www.imagemagick.org/)
-- [Inkscape](https://inkscape.org)
 
 | Library           | Language   | License      |
 | ------------------|------------|--------------|
@@ -46,3 +39,12 @@ writing chemical table files and generating SMILES in MolPad.
 ### GLmol
 The GLmol source in MolView is forked from GLmol v0.47 and contains a number of
 modifications which are mainly focused on code refactoring.
+
+### Build tools
+Apart from the JavaScript and PHP libraries which were used to create MolView,
+there are also a couple of programs which are required to transform all source
+files into a useful program. These programs are listed below.
+- [Grunt](http://gruntjs.com/)
+- [Bower](http://bower.io/)
+- [ImageMagick](http://www.imagemagick.org/)
+- [Inkscape](https://inkscape.org)
