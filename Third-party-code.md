@@ -1,8 +1,13 @@
 Third-party code
 ================
-This section contains information about third-party code used to built MolView.
-Apart from the JavaScript and PHP libraries listed below a number of tools are
-used to build MolView including [Grunt](http://gruntjs.com/) and [Bower](http://bower.io/).
+This document contains information about third-party code used to create MolView.
+Apart from the JavaScript and PHP libraries listed below a number of programs are
+used to build MolView including:
+
+- [Grunt](http://gruntjs.com/)
+- [Bower](http://bower.io/)
+- [ImageMagick](http://www.imagemagick.org/)
+- [Inkscape](https://inkscape.org)
 
 | Library           | Language   | License      |
 | ------------------|------------|--------------|

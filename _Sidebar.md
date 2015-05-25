@@ -1,6 +1,5 @@
 - **[[Home|Home]]**
 - **[[Third party code|Third-party-code]]**
 - **[[Roadmap|Roadmap]]**
-  - [[MolView3 draft|MolView3-draft]]
   - [[Reaction dynamics|Reaction-dynamics]]
   - [[Emscripten applications|Emscripten-applications]]

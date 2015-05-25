@@ -1,25 +1,15 @@
 Roadmap
 =======
-I have many future plans for MolView! Not only do I want to implement new
-features on top of the current features. I also want to create a whole
-new architecture so everyone with a little knowledge about programming and a lot
-of interest in chemistry can build add-ons and share them with others.
-Feel free to contact <info@molview.org> if you have ideas you think should be
-added to this page.
+This document contains a glimpse into the future of MolView. It contains an
+extensive list of things features that are not present in MolView 2.x but should
+be added to future versions. This document is not updated anymore and the
+development on the features described in this document continues in the next
+major version of MolView.
 
-Next version
+User stories
 ------------
-The next major version of MolView, MolView 3, will will be entirely rewritten in
-order to make MolView more sustainable and suitable for new features.
-I'm currently working out a draft for this version: [[MolView3 draft|MolView3-draft]].
-
-Features
---------
-This section contains a list of features I want to add to MolView sometime soon.
-These features will be added to the GitHub issue tracker and bundled using
-milestones in order keep track of progress. All features in this list are
-formulated as [User Stories](http://scrummethodology.com/scrum-user-stories/)
-in order to describe their relevance.
+This is a list of [User Stories](http://scrummethodology.com/scrum-user-stories/)
+which describe a number of features that are missing in MolView 2.x.
 
 + **Common**
     + As a new user, *I want to follow a tour trough MolView* so that I can learn it fast
@@ -63,15 +53,16 @@ in order to describe their relevance.
 
 Ideas
 -----
-Below is a list containing ideas for new MolView features which require more
-research and have less priority. They would make MolView much more awesome though.
+This is a list containing ideas for new MolView features which require more
+research and have less priority. They would make MolView even more awesome though.
 
-- [[Reaction dynamics|Reaction-dynamics]] platform
-- Protein-ligand complexes 2D depiction like in [PoseView](http://poseview.zbh.uni-hamburg.de)
+- [[Reaction dynamics|Reaction-dynamics]]
+- Protein-ligand complexes 2D depiction like in [PoseView]
 - Volumetric and mesh rendering of electron density maps
 - Protein isosurface calculation and rendering
 - HOMO/LUMO for small molecules
-- OBJ and PovRay export + server-side PovRay rendering
+- OBJ export for 3D printing
+- Server-side [PovRay] or [QuteMol] rendering
 - H-bonds and SS-bonds in 3D view for proteins
 - Extensive spectra analysis tools
 - Server-side thumbnail rendering
@@ -80,10 +71,13 @@ research and have less priority. They would make MolView much more awesome thoug
 - Range search and permanently saving searches
 - Google Drive Realtime implementation
 
+[PoseView]: http://poseview.zbh.uni-hamburg.de
+[PovRay]: http://www.povray.org/
+[QuteMol]: http://qutemol.sourceforge.net/
+
 Interesting datasets and databases
 ----------------------------------
-Below is a list containing datasets and databases which should probably be
-implented in MolView.
+This is a list containing datasets and databases which could be implemented in MolView.
 
 - [PDBe](http://www.ebi.ac.uk/pdbe/): PDB mirror which might be more suitable than RCSB
 - [Smorf](http://www.smorf.nl/): crystal morphology data
@@ -95,13 +89,13 @@ implented in MolView.
 
 Interesting libraries and technologies
 --------------------------------------
-Below is a list of interesting stuff which could be implemented in MolView.
+This is a list of interesting stuff which could be used in MolView.
 
 - [[Emscripten|Emscripten-applications]]: LLVM-to-JavaScript compiler
 - [Native Client](https://developer.chrome.com/native-client): runs C/C++ in browsers
 - [JavaScript++](http://www.jspplang.org/): C++ like language which can be transcompiled into JavaScript
 - [Lodash](https://lodash.com/): powerful utilities for better code
-- [3Dmol.js](https://github.com/dkoes/3Dmol.js/): active GLmol fork
+- [3Dmol.js](https://github.com/dkoes/3Dmol.js/): awesome GLmol fork
 - [PV](http://github.com/biasmv/pv): beautiful protein viewer
 - [NGL](https://github.com/arose/ngl): gorgeous protein viewer
 - [Molecule Shapes](https://github.com/phetsims/molecule-shapes): interactive PhET simulation of lone-pairs

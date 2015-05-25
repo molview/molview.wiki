@@ -1,8 +1,7 @@
 Reaction dynamics
 ==================
-Reaction dynamics are a very useful and interesting part of computational
-chemistry. This page contains a collection of Open-Source software, databases
-and ideas to bring reaction dynamics to MolView.
+This document contains a collection of Open-Source software, databases and ideas
+to bring reaction dynamics to MolView.
 
 Software
 --------
@@ -26,11 +25,11 @@ dynamics simulations for MolView.
     Toolkit for atomistic and molecular simulations
     ([GitHub repository](https://github.com/cp2k/cp2k))
 
-Databases
----------
-This list contains reaction dynamics trajectory databases. Currently the list
-only includes molecular dynamics trajectories of macro-structures. It seems
-not many reaction dynamics databases containing trajectories exist.
+Protein trajectory databases
+----------------------------
+It seems that there are perhaps no organic reaction dynamics databases containing
+reaction trajectories at all. However, there are a couple of databases which
+store a collection of molecular dynamics trajectories of macro-structures.
 
 - **Molecular Dynamics Extended Library** ([MoDEL](http://mmb.pcb.ub.es/MoDEL/))
     Contains molecular dynamics trajectories of monomeric soluble macromolecules

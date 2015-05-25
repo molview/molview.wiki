@@ -1,13 +1,14 @@
+[Emscripten]: http://emscripten.org
+[asm.js]: http://asmjs.org/
+
 Emscripten applications
 =======================
+This document contains some information about [Emscripten] and how it could be
+used in MolView.
 
-[Emscripten](http://emscripten.org) is an LLVM-based project that compiles
-C and C++ into highly-optimizable JavaScript in [asm.js](http://asmjs.org/) format.
-This lets you run C and C++ on the web at near-native speed, without plugins.
-
-Emscripten opens up new possibilities for MolView like real-time 3D structure generation
-or client-side structural formula depiction. This page contains a collection of
-libraries and ideas which could be implemented in MolView using Emscripten.
+Emscripten is an LLVM-based project that compiles C and C++ into
+highly-optimizable JavaScript in the [asm.js] format. This lets you run
+C and C++ on the web at near-native speed, without browser plugins.
 
 Helium
 ------
